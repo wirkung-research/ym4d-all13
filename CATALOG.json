@@ -1,0 +1,194 @@
+{
+  "repository": "wirkung-research/ym4d-all13",
+  "version": "1.0.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "file_count": 37,
+  "merkle_root": "00057e176ebf838ce342bc8ab339801a6bb02afeb29552fbab661440084ebac8",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 95,
+      "sha256": "20a962075cc7368bc13a458e7b3cae6cb2887c32842a4a6f8d8198a47b4d34b6"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 1893,
+      "sha256": "a7b651df410fe69d0c9cdaa1c73ced5c8a77a66443edfb31febf13db7dcc5817"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 886,
+      "sha256": "12012174b190e994aaae47c4ce4cf8398f31478404db7a33fca1b33e553f1d95"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 4720,
+      "sha256": "b7668075c7b9b0ddcbb31ddaae4ce08142312d2a68e16a20b362047fe3d183f7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5712,
+      "sha256": "30b6e35e224bf22fb4d3d7040d6e3fed94525176dd5a954837f49e1e5e0ac6e3"
+    },
+    {
+      "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
+      "bytes": 17658,
+      "sha256": "2e8fc4d28060f2baf480f1bb8ec40c0cce510a23927594a003ec8664c866e101"
+    },
+    {
+      "path": "certs/theorem_all_compact_simple_g_and_center_quotient_lift_dossier.json",
+      "bytes": 97654,
+      "sha256": "aedcbfa7afcc330a61a90e5eb2b88bb0774479a802a14f9c7f01bffa067dac1f"
+    },
+    {
+      "path": "certs/theorem_w1_curved_frd_bkar_mayer_os03_all13_dossier.json",
+      "bytes": 12752,
+      "sha256": "ecade1335e094ce237a06cfd2465c55958799a18950ba29fec488ca45f1f6dad"
+    },
+    {
+      "path": "certs/theorem_w1_iterated_balaban_reblocking_all13_dossier.json",
+      "bytes": 8611,
+      "sha256": "c91793275ed7da5661a4612c39470addeb912a74e534909a13c3e508ef281391"
+    },
+    {
+      "path": "certs/theorem_w1_uv_cauchy_limit_os03_all13_dossier.json",
+      "bytes": 15239,
+      "sha256": "2ecdfdc3676ac50a7c0f2c669d6c29a30b6c2ed02bcfe1b20d2a694885ecdc0d"
+    },
+    {
+      "path": "certs/verification_receipt.json",
+      "bytes": 1558,
+      "sha256": "14c86e36182d4186a466028e22d2f17505ef410ea4d8b96d85ee83ef910226f6"
+    },
+    {
+      "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
+      "bytes": 202937,
+      "sha256": "ce55442aec5c3e9bcd49550515fcc279fe663affbd7e4716e9d567fea8a32372"
+    },
+    {
+      "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
+      "bytes": 1198587,
+      "sha256": "299a134bc2fd647c59226d71d0a0384e3897c04866c3d5ed795ff7071dcb8d4c"
+    },
+    {
+      "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
+      "bytes": 215399,
+      "sha256": "0e8a346672f8a0787f20238028767323d98ffcd6ef6c101a25cf3e4596248368"
+    },
+    {
+      "path": "proofs/QrsiFr05TheoremUCore.lean",
+      "bytes": 9581,
+      "sha256": "3eae7ee434e397f7c2e75a1697be7bf2b804a44a2b5e93e2a0fd155ced1bdb9a"
+    },
+    {
+      "path": "proofs/Ym4dAll13AkltCore.lean",
+      "bytes": 62995,
+      "sha256": "62528cd751222c0aefebec8e192ecc2454fbde83d676e25ae6a9415e615db7b1"
+    },
+    {
+      "path": "proofs/Ym4dAllCompactSimpleLieCore.lean",
+      "bytes": 49327,
+      "sha256": "ee0a6cfe17814c085b13e496f485dc89a22e08143cc0583e293d62dbdec609ec"
+    },
+    {
+      "path": "proofs/Ym4dCartanGramAndQuotientSubspectrumCore.lean",
+      "bytes": 58896,
+      "sha256": "5b0dbed4d3e08134b96aa2a9195dcbc974bc1bf8339a8dcdca50927143251ae1"
+    },
+    {
+      "path": "proofs/Ym4dTrue4dWilsonCore.lean",
+      "bytes": 79718,
+      "sha256": "568848e7516e97392bf43deddc4beae1bed02aae123b3a09674b28618fa21aab"
+    },
+    {
+      "path": "proofs/lean-toolchain",
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    {
+      "path": "scripts/verify_catalog.py",
+      "bytes": 3461,
+      "sha256": "6ec8ed4cf78bb66689af86ee86b80ed4467a6e5712bb764edf5bce494d8093ee"
+    },
+    {
+      "path": "smt2/causal_v5_allk_semigroup_inductive.smt2",
+      "bytes": 638,
+      "sha256": "029900dcd7c8e6bf8c076dcd90554db77a2f76427cefd4111c36c976941c5299"
+    },
+    {
+      "path": "smt2/clay_v12_0mul_div2205_all65536.smt2",
+      "bytes": 3208,
+      "sha256": "421e591df956fe2062a1ab9c4c33bcf4df18bcd602cbd61090af0db96374c39b"
+    },
+    {
+      "path": "smt2/clay_v17_0mul_div46305_all65536.smt2",
+      "bytes": 4343,
+      "sha256": "4ddaffc555e2ff72758550b41540634be578f84ae525358ab5b6cbee4a1a613d"
+    },
+    {
+      "path": "smt2/fr05_div50421_0mul_all65536_bwz.smt2",
+      "bytes": 2891,
+      "sha256": "f637a482ab11de4bbf9cc66dbdfc12745dd00fe9eeb66db3547007ed929e9514"
+    },
+    {
+      "path": "smt2/fr05_ym4d_all13_multiscale_master_z3.smt2",
+      "bytes": 9320,
+      "sha256": "67a5c4cf0075d01ca27df6d8b43da10ce7a62aeb185783ba6841fa1c3b1ccbb9"
+    },
+    {
+      "path": "smt2/theorem_4color_2core_surface_all13_z3.smt2",
+      "bytes": 107890,
+      "sha256": "e6994cd8c4688dbe82ffbd57f0d1662b2a95898eb7ae8b2df0cbba05546e77cd"
+    },
+    {
+      "path": "smt2/theorem_4color_fp_clique_and_vortex_all13_z3.smt2",
+      "bytes": 147467,
+      "sha256": "873652bc6686ec473048da0b988f9d846bcbfc4b778aadd434075fb5582fc401"
+    },
+    {
+      "path": "smt2/theorem_all13_unified_multiscale_ym4d_master_z3.smt2",
+      "bytes": 10009,
+      "sha256": "0bb5fd13c8401f46fbc2240fc76a7f011bf4c8427d3a9b278ec30425256b1ca5"
+    },
+    {
+      "path": "smt2/theorem_all_compact_simple_g_and_center_quotient_lift_z3.smt2",
+      "bytes": 29721,
+      "sha256": "2227282ed773ef4e53417bb559d94f836e928c5e02cdb2367424856d59944abb"
+    },
+    {
+      "path": "smt2/theorem_w1_curved_frd_bkar_mayer_os03_all13_z3.smt2",
+      "bytes": 28991,
+      "sha256": "8e14aeb67a96591e2f2c9213edcf5c3e5d48192ba3c40779641bdd1e3dcb3b97"
+    },
+    {
+      "path": "smt2/theorem_w1_iterated_balaban_reblocking_all13_z3.smt2",
+      "bytes": 13165,
+      "sha256": "8ac5689d7d0e3035898445f3a08a027208fe3e87c7dd496415963106e41ce8d0"
+    },
+    {
+      "path": "smt2/theorem_w1_uv_cauchy_limit_os03_all13_z3.smt2",
+      "bytes": 42300,
+      "sha256": "74a4040dff2220b6997acfc02497331320752d46b7ffb1d8eb352be4c1513629"
+    },
+    {
+      "path": "smt2/ym24_theorems.smt2",
+      "bytes": 548,
+      "sha256": "26d15c294453c6430d79fde4014c7ae26a4265e4247792a91b65f6f10e1c138b"
+    },
+    {
+      "path": "smt2/ym25_cmi_all_g_theorems.smt2",
+      "bytes": 589,
+      "sha256": "903f0a83e2c014aba205687e85e54bec8e39cabe423966197fe8f594344085a1"
+    },
+    {
+      "path": "smt2/ym26_wall_breaker_theorems.smt2",
+      "bytes": 551,
+      "sha256": "70723ecbbd11ea3d24dfebbeeb8d407c7d4526bbedaf658c93d766f010333467"
+    },
+    {
+      "path": "verify_all.sh",
+      "bytes": 1778,
+      "sha256": "0758015516495d8915f8d5a46ec63fff75e38616f1fefe92199ab795ab52ff4a"
+    }
+  ]
+}

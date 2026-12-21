@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this paper, formal Lean 4.36.0 proofs, SMT-LIB 2.6 obligations, or zero-float verification suite, please cite it using the metadata below."
+title: "Constructive Existence and Positive Mass Gap of Four-Dimensional Quantum Yang–Mills Theory Across All Compact Simple Lie Groups"
+authors:
+  - family-names: "Foss"
+    given-names: "David Tom"
+    affiliation: "Wirkung Inc."
+    email: "contact@wirku.ng"
+doi: "10.5281/zenodo.25498280"
+repository-code: "https://github.com/wirkung-research/ym4d-all13"
+url: "https://wirku.ng"
+license: "PolyForm-Noncommercial-1.0.0"
+date-released: "2026-12-21"
+version: "1.0.0"
+keywords:
+  - yang-mills
+  - mass-gap
+  - constructive-quantum-field-theory
+  - osterwalder-schrader
+  - wightman-qft
+  - compact-simple-lie-groups
+  - center-quotients
+  - lattice-gauge-theory
+  - zero-float-cap
+  - lean4
+  - smt-lib2
