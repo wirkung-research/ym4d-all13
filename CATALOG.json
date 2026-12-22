@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 41,
-  "merkle_root": "19bb83a948c65ffe10ef2e19e4df7a0005deca080a77e60581fb285f6370d7fd",
+  "merkle_root": "efe375e898a5c477e00db6096e23a43076cb86bbed0da809755eeb24b293acd9",
   "files": [
     {
       "path": ".gitignore",
@@ -22,8 +22,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 4720,
-      "sha256": "b7668075c7b9b0ddcbb31ddaae4ce08142312d2a68e16a20b362047fe3d183f7"
+      "bytes": 8790,
+      "sha256": "6c8e5e1cbf1b6a2a9f4048d9a4487f14446eca97a7c66006fb8cd5d8de77e9d8"
     },
     {
       "path": "README.md",
