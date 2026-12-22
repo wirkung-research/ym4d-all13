@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 41,
-  "merkle_root": "568eed53ae9d244e2573a3974cf86f534525068817a21e2b6b239d62b4227f36",
+  "merkle_root": "19bb83a948c65ffe10ef2e19e4df7a0005deca080a77e60581fb285f6370d7fd",
   "files": [
     {
       "path": ".gitignore",
@@ -27,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7009,
-      "sha256": "c702639b3171525f492d6de9a98530b768ca51a89fa56002aa20e4f3adba95cf"
+      "bytes": 7888,
+      "sha256": "540ff37bf57322f395a8ec4e7ba057a72959f57b33e2f8c89d2ffd26db2888e3"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
