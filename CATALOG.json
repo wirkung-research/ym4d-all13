@@ -2,8 +2,8 @@
   "repository": "wirkung-research/ym4d-all13",
   "version": "1.0.0",
   "license": "PolyForm-Noncommercial-1.0.0",
-  "file_count": 37,
-  "merkle_root": "00057e176ebf838ce342bc8ab339801a6bb02afeb29552fbab661440084ebac8",
+  "file_count": 41,
+  "merkle_root": "568eed53ae9d244e2573a3974cf86f534525068817a21e2b6b239d62b4227f36",
   "files": [
     {
       "path": ".gitignore",
@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 1893,
-      "sha256": "a7b651df410fe69d0c9cdaa1c73ced5c8a77a66443edfb31febf13db7dcc5817"
+      "bytes": 2285,
+      "sha256": "8032e94c408a0cfb66539a92cdde14c09aa26c9dcf9ecd1a5782c0ae385c998d"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 886,
-      "sha256": "12012174b190e994aaae47c4ce4cf8398f31478404db7a33fca1b33e553f1d95"
+      "bytes": 933,
+      "sha256": "aedd6de1cd5182652452fe34a8634d4bc45802f60b3b01758a7e0b0ffc1401c1"
     },
     {
       "path": "LICENSE",
@@ -27,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5712,
-      "sha256": "30b6e35e224bf22fb4d3d7040d6e3fed94525176dd5a954837f49e1e5e0ac6e3"
+      "bytes": 7009,
+      "sha256": "c702639b3171525f492d6de9a98530b768ca51a89fa56002aa20e4f3adba95cf"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
@@ -57,23 +57,23 @@
     },
     {
       "path": "certs/verification_receipt.json",
-      "bytes": 1558,
-      "sha256": "14c86e36182d4186a466028e22d2f17505ef410ea4d8b96d85ee83ef910226f6"
+      "bytes": 1951,
+      "sha256": "877a586f5ee04a76b16179c534143b73cbaa3e437a75673ec9f9ce49b571fb8f"
     },
     {
       "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
-      "bytes": 202937,
-      "sha256": "ce55442aec5c3e9bcd49550515fcc279fe663affbd7e4716e9d567fea8a32372"
+      "bytes": 214956,
+      "sha256": "e2ba9a2bfe7f1e8b71d0b2bf2a56e3891100b330892b8c2d589a1841f3a2dd7f"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
-      "bytes": 1198587,
-      "sha256": "299a134bc2fd647c59226d71d0a0384e3897c04866c3d5ed795ff7071dcb8d4c"
+      "bytes": 1241072,
+      "sha256": "a14d7f1b6b28181f09fa0c27c3a3ad9eafbad0bccf135852c5b925bef51c6b3d"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
-      "bytes": 215399,
-      "sha256": "0e8a346672f8a0787f20238028767323d98ffcd6ef6c101a25cf3e4596248368"
+      "bytes": 238164,
+      "sha256": "4cf0f516779f056ff800115703b67b1478ddc05c1c44800291f4dce5ab52e184"
     },
     {
       "path": "proofs/QrsiFr05TheoremUCore.lean",
@@ -94,6 +94,16 @@
       "path": "proofs/Ym4dCartanGramAndQuotientSubspectrumCore.lean",
       "bytes": 58896,
       "sha256": "5b0dbed4d3e08134b96aa2a9195dcbc974bc1bf8339a8dcdca50927143251ae1"
+    },
+    {
+      "path": "proofs/Ym4dConfinementAndAltPathsCore.lean",
+      "bytes": 44676,
+      "sha256": "2ec6b6efc032b8dd343dd7402326ce4480a820b3f3ed987773abb979f3f5790c"
+    },
+    {
+      "path": "proofs/Ym4dConfinementAreaLawAndAltPathsCore.lean",
+      "bytes": 30730,
+      "sha256": "2b9caa5c040ec3852c6165436faaa42b623da11d9bacdb1155fe8c3193d3151d"
     },
     {
       "path": "proofs/Ym4dTrue4dWilsonCore.lean",
@@ -171,6 +181,16 @@
       "sha256": "74a4040dff2220b6997acfc02497331320752d46b7ffb1d8eb352be4c1513629"
     },
     {
+      "path": "smt2/theorem_ym4d_center_bitmask_and_4k_bwz.smt2",
+      "bytes": 1714,
+      "sha256": "47cd8d1017d7f41cda61856a61c7052158dcab51694346810468d16ded940aa7"
+    },
+    {
+      "path": "smt2/theorem_ym4d_confinement_and_altpaths_z3.smt2",
+      "bytes": 7118,
+      "sha256": "fb7148126678d208839e7bb60e4f9cf4be816359950ff49059cbf217afde887a"
+    },
+    {
       "path": "smt2/ym24_theorems.smt2",
       "bytes": 548,
       "sha256": "26d15c294453c6430d79fde4014c7ae26a4265e4247792a91b65f6f10e1c138b"
@@ -187,8 +207,8 @@
     },
     {
       "path": "verify_all.sh",
-      "bytes": 1778,
-      "sha256": "0758015516495d8915f8d5a46ec63fff75e38616f1fefe92199ab795ab52ff4a"
+      "bytes": 3926,
+      "sha256": "55021f55d0084ce83c1c0982adfbf1afefa9c0793e31ee4d544e0cda9ed156b9"
     }
   ]
 }

@@ -6,15 +6,17 @@ authors:
     given-names: "David Tom"
     affiliation: "Wirkung Inc."
     email: "contact@wirku.ng"
-doi: "10.5281/zenodo.25498280"
+doi: "10.5281/zenodo.25534755"
 repository-code: "https://github.com/wirkung-research/ym4d-all13"
 url: "https://wirku.ng"
 license: "PolyForm-Noncommercial-1.0.0"
-date-released: "2026-12-21"
-version: "1.0.0"
+date-released: "2026-12-22"
+version: "2.1.0"
 keywords:
   - yang-mills
   - mass-gap
+  - quark-confinement
+  - wilson-loop-area-law
   - constructive-quantum-field-theory
   - osterwalder-schrader
   - wightman-qft
