@@ -312,9 +312,9 @@
 (define-fun q_A () Real (* (/ 27.0 4.0) A_wt d_blk W_qfib (+ z0_b (/ eps_star A_wt))))
 ; Exact 1-loop drift floor: (1/4) * (2 b0 ln 2) > (1/4) * (11 * h_dual / 24) * (7/100) = 77*h_dual/9600
 (define-fun drift_floor () Real (/ (* 77.0 h_dual) 9600.0))
-; Exact PRIM-129 m=2 zero-d connected Wick bound: e2 <= 3e11 * g2^2
+; Exact m=2 zero-d connected Wick bound: e2 <= 3e11 * g2^2
 (define-fun e2_ub () Real (* 300000000000.0 g2 g2))
-; Exact PRIM-129 g^2 * kappa_1 soundness guard: g2 * 25000 * (dim_G + 4)^3 < 1 < 4*ln(2)
+; Exact g^2 * kappa_1 soundness guard: g2 * 25000 * (dim_G + 4)^3 < 1 < 4*ln(2)
 (define-fun g2_k1_ub () Real (* 25000.0 g2 (+ dim_G 4.0) (+ dim_G 4.0) (+ dim_G 4.0)))
 (assert (and
   (>= h_dual 2.0)
@@ -328,9 +328,9 @@
   (>= q_A (/ 1.0 132.0))
   ; (8b) 1-loop drift dominance: 16 * eps_star < drift_floor for all h_dual >= 2, dim_G >= 3
   (>= (* 16.0 eps_star) drift_floor)
-  ; (8c) PRIM-129 g^2 * kappa_1 soundness guard strictly < 1 < 4*ln(2) for all dim_G >= 3
+  ; (8c) g^2 * kappa_1 soundness guard strictly < 1 < 4*ln(2) for all dim_G >= 3
   (>= g2_k1_ub 1.0)
-  ; (8d) PRIM-129 m=2 connected Wick strictly < z0_b / 4 for all dim_G >= 3
+  ; (8d) m=2 connected Wick strictly < z0_b / 4 for all dim_G >= 3
   (>= (* 4.0 e2_ub) z0_b)
 ))
 (check-sat)

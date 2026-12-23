@@ -6,12 +6,12 @@ authors:
     given-names: "David Tom"
     affiliation: "Wirkung Inc."
     email: "contact@wirku.ng"
-doi: "10.5281/zenodo.25548498"
+doi: "10.5281/zenodo.25548740"
 repository-code: "https://github.com/wirkung-research/ym4d-all13"
 url: "https://wirku.ng"
 license: "PolyForm-Noncommercial-1.0.0"
 date-released: "2026-12-23"
-version: "2.2.2"
+version: "2.2.3"
 keywords:
   - yang-mills
   - mass-gap

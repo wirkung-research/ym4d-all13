@@ -1,4 +1,4 @@
-; Auto-synthesized by arm18 3+1 Meta-Wirkung v10 (d=46305 = 5x7x7x7x3x3x3)
+; Zero-multiplier exact uint16 division circuit (d=46305 = 5x7x7x7x3x3x3)
 ; Exhaustive ALL-65,536 uint16 bit-exact QF_BV equivalence proof (Z3 + Bitwuzla)
 (set-logic QF_BV)
 (declare-fun x16 () (_ BitVec 16))

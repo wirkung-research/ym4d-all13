@@ -2,7 +2,7 @@
 ; SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 ;
 ; theorem_ym4d_transfer_operator_relay_z3.smt2
-; 16 Standalone QF_NIA UNSAT Obligations for the 4D Wilson Transfer-Operator
+; 21 Standalone QF_NIA UNSAT Obligations for the 4D Wilson Transfer-Operator
 ; Schur-Complement SOS + Rayleigh-Dirichlet Multiscale Mass-Gap Relay (§8.3 & §6.4).
 ; Every negation is encoded as a top-level `(assert (or ...))` block for automated
 ; non-vacuity SAT auditing in `verify_all.sh`.
@@ -280,6 +280,65 @@
   (>= (* D Bcons4) (* (- D Atot) G0))
   (>= (* D Bcons2) (* (- D Atot) G0))
   (<= GK 0)
+))
+(check-sat)
+(pop 1)
+
+; 19. Volume-Uniform L^3 Cell-Wise Dirichlet & Block-Variance Summation Step (Zero L^3 Factor)
+(push 1)
+(declare-const D Int) (declare-const Dr Int) (declare-const rLoLoc Int) (declare-const rHiLoc Int)
+(declare-const gapRef Int)
+(declare-const ErefP Int) (declare-const EtildeP Int) (declare-const VrefP Int) (declare-const VtildeP Int)
+(declare-const eRefB Int) (declare-const eTildeB Int) (declare-const vRefB Int) (declare-const vTildeB Int)
+(assert (> D 0)) (assert (> Dr 0)) (assert (> rLoLoc 0)) (assert (> rHiLoc 0))
+(assert (>= gapRef 0))
+(assert (<= (* rLoLoc ErefP) (* Dr EtildeP)))
+(assert (<= (* rLoLoc eRefB) (* Dr eTildeB)))
+(assert (<= (* Dr VtildeP) (* rHiLoc VrefP)))
+(assert (<= (* Dr vTildeB) (* rHiLoc vRefB)))
+(assert (<= (* gapRef (+ VrefP vRefB)) (* D (+ ErefP eRefB))))
+(assert (or
+  (> (* rLoLoc (+ ErefP eRefB)) (* Dr (+ EtildeP eTildeB)))
+  (> (* Dr (+ VtildeP vTildeB)) (* rHiLoc (+ VrefP vRefB)))
+  (> (* rLoLoc gapRef (+ VtildeP vTildeB)) (* D rHiLoc (+ EtildeP eTildeB)))
+))
+(check-sat)
+(pop 1)
+
+; 20. Multiscale Orthogonal Projection Telescoping (I = P_N + sum (P_{m+1} - P_m)) & w = 0 Intra-Block Hodge Damping mu_2 <= 1/8
+(push 1)
+(declare-const D Int) (declare-const normSq Int) (declare-const lamN Int)
+(declare-const p0 Int) (declare-const p1 Int) (declare-const p2 Int) (declare-const p3 Int)
+(declare-const lam0 Int) (declare-const lam1 Int) (declare-const lam2 Int)
+(assert (> D 0)) (assert (> normSq 0))
+(assert (= p0 0)) (assert (<= p0 p1)) (assert (<= p1 p2)) (assert (<= p2 p3)) (assert (= p3 normSq))
+(define-fun q0 () Int (- p1 p0))
+(define-fun q1 () Int (- p2 p1))
+(define-fun q2 () Int (- p3 p2))
+(assert (<= (* 8 lam0) D)) (assert (<= (* 8 lam1) D)) (assert (<= (* 8 lam2) D))
+(assert (<= (* normSq lamN) (+ (* q0 lam0) (* q1 lam1) (* q2 lam2))))
+(assert (or
+  (not (= (+ p0 q0 q1 q2) normSq))
+  (> (* 8 (+ (* q0 lam0) (* q1 lam1) (* q2 lam2))) (* D normSq))
+  (> (* 8 lamN) D)
+))
+(check-sat)
+(pop 1)
+
+; 21. Complete Volume-Uniform Full-Spectrum Dichotomy (w > 0 Pushforward AND w = 0 Ran(Q_N) Hodge) + All-13 r > 7/8 > 1/8
+(push 1)
+(declare-const D Int) (declare-const lamN Int) (declare-const rN Int)
+(declare-const w Int) (declare-const normSq Int)
+(assert (> rN 0)) (assert (< rN D)) (assert (<= D (* 8 rN)))
+(assert (> normSq 0)) (assert (>= w 0)) (assert (<= w normSq))
+(assert (=> (> w 0) (<= lamN rN)))
+(assert (=> (= w 0) (<= (* 8 lamN) D)))
+(assert (or
+  (>= (* 7 1002516) (* 8 1000000))
+  (>= (* 1 1002516) (* 8 1000000))
+  (> lamN rN)
+  (>= lamN D)
+  (<= (- D rN) 0)
 ))
 (check-sat)
 (pop 1)

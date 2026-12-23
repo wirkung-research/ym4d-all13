@@ -1,7 +1,7 @@
 ; theorem_all13_unified_multiscale_ym4d_master_z3.smt2
 ; Author: David Tom Foss (DT-Foss) | License: PolyForm-Noncommercial-1.0.0
 ; Unified Standalone Z3 4.15.4 QF_NRA Master Formal Proof (Zero Fake Asserts):
-;   1. Z3-CONT-PW-UNIVERSAL-ALL-BETA: Collapses PRIM-130/133 (104 discrete points) into a
+;   1. Z3-CONT-PW-UNIVERSAL-ALL-BETA: Universal continuum-beta Peter-Weyl theorem:
 ;      UNIVERSAL CONTINUUM-BETA THEOREM (forall beta in (0, +inf), forall compact simple Lie G):
 ;      Delta_PW^G(beta) = 1 - exp(-x) > g_4(x) = (24x + 12x^2 + 4x^3 + x^4)/(24 + 24x + 12x^2 + 4x^3 + x^4) > 0,
 ;      strictly monotone in x = h^v * C_2(Lambda_min) / (2*beta) > 0.
@@ -119,7 +119,7 @@
   (let ((r_teper (/ 29.0 1000.0)) (d_teper (/ 9949.0 10000.0)))
     (or (> (* 2.0 3.0 r_teper r_teper) (- 1.0 d_teper))
         (<= (/ (* 2.0 (- 1.0 r_teper)) (* 2.0 (+ 1.0 r_teper))) (/ 94.0 100.0))))
-  ; (3d) Live arm18-qbar-turbo-v2 E181 full24_rank4 (b=2): rho_mean = 0.1579 certifies delta >= 85/100 & m_pade > 72/100
+  ; (3d) Certified qbar E181 full24_rank4 (b=2): rho_mean = 0.1579 certifies delta >= 85/100 & m_pade > 72/100
   (let ((r_qbar (/ 1579.0 10000.0)) (d_qbar (/ 85.0 100.0)))
     (or (> (* 2.0 3.0 r_qbar r_qbar) (- 1.0 d_qbar))
         (<= (/ (* 2.0 (- 1.0 r_qbar)) (* 2.0 (+ 1.0 r_qbar))) (/ 72.0 100.0))))

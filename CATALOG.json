@@ -1,9 +1,9 @@
 {
   "repository": "wirkung-research/ym4d-all13",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 45,
-  "merkle_root": "dd1fdcd39193e33568d1ffb644c6b1b3b6052e474ef63238844ba5a87b4b9838",
+  "merkle_root": "60f030d7e03f2deec3aa8b7acd41ddcb52ba3215330fc2ea8da81afbcbd65c28",
   "files": [
     {
       "path": ".gitignore",
@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2477,
-      "sha256": "b889d743e4771cd5d822570e8e3d775d72573bb32bed6fd6c2de74041cd1d84d"
+      "bytes": 2592,
+      "sha256": "bf2ee2149500c7ccf34715f9368765543c790948bf179bc598bca60afddd7c78"
     },
     {
       "path": "CITATION.cff",
       "bytes": 933,
-      "sha256": "50c6c2896816f8a9dce3e6aecd15b9e62decd7a1b6216fe46dda227329725e5e"
+      "sha256": "177f6d958e278025458f4cefab404dbbd2ac9d2bd076ac206d98b6ef1bb04fd2"
     },
     {
       "path": "LICENSE",
@@ -27,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10895,
-      "sha256": "fa344c123771178aac6688894d6e529a76391521cf5efb56e1d02f21b71b4cb5"
+      "bytes": 11897,
+      "sha256": "1e7e0cbbdafce686cac9d982c5b6d199058d5c6c528f46683086583b759609bf"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
@@ -67,18 +67,18 @@
     },
     {
       "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
-      "bytes": 241936,
-      "sha256": "772ee285b75f172ba283d8aec58333d96503c1a1c61f94a2b467cbf05652d5da"
+      "bytes": 244113,
+      "sha256": "aefe43d81dbae476da506169675fb597c411a9952f3588a5d9ad2d5fc11445f2"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
-      "bytes": 1271614,
-      "sha256": "9411eaf9be39e3af63842b866d012214d679704441312aaeb4963ec224777ea1"
+      "bytes": 1275204,
+      "sha256": "35e1cffcf17734bd35e9995c22eec04efd721de1522cd9788f5019e2f330b8b3"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
-      "bytes": 255867,
-      "sha256": "8c169f0d67273f180bdb569b485d7d90aa383395ec8d1490fdf5300d8e290512"
+      "bytes": 258205,
+      "sha256": "e5615cca37fae35af08627d7121cdb390d4f40467af05402643860d8c2d4de16"
     },
     {
       "path": "proofs/QrsiFr05TheoremUCore.lean",
@@ -87,13 +87,13 @@
     },
     {
       "path": "proofs/Ym4dAll13AkltCore.lean",
-      "bytes": 62995,
-      "sha256": "62528cd751222c0aefebec8e192ecc2454fbde83d676e25ae6a9415e615db7b1"
+      "bytes": 62909,
+      "sha256": "90f5f8d4b78871f3e05ab7fe8ba88699d4ca998667e0c082b0d8f52044a7b6bd"
     },
     {
       "path": "proofs/Ym4dAllCompactSimpleLieCore.lean",
-      "bytes": 49327,
-      "sha256": "ee0a6cfe17814c085b13e496f485dc89a22e08143cc0583e293d62dbdec609ec"
+      "bytes": 49264,
+      "sha256": "eb972264deb73d952d197184cf8cf62f4c7fabf675be459d117e5d5f0e9d43d4"
     },
     {
       "path": "proofs/Ym4dCartanGramAndQuotientSubspectrumCore.lean",
@@ -112,13 +112,13 @@
     },
     {
       "path": "proofs/Ym4dTransferOperatorRelayCore.lean",
-      "bytes": 93214,
-      "sha256": "4f343f180fcd0b6dfd82992969c14559ba720afbf8122783b750957b2d2ab728"
+      "bytes": 107521,
+      "sha256": "d2989785197d6104edf5079ec1bad82f7989ca653f88fbae0ff3ce8be5cc3c82"
     },
     {
       "path": "proofs/Ym4dTrue4dWilsonCore.lean",
-      "bytes": 79718,
-      "sha256": "568848e7516e97392bf43deddc4beae1bed02aae123b3a09674b28618fa21aab"
+      "bytes": 79292,
+      "sha256": "498fbe9f6b5f4bb9cb570324b76ab74d9a7dab408475474248442c2045c65d59"
     },
     {
       "path": "proofs/lean-toolchain",
@@ -128,7 +128,7 @@
     {
       "path": "scripts/verify_catalog.py",
       "bytes": 3461,
-      "sha256": "e8db2728250d5927a2d323ab57239a4f97cbee8a68fff13a1919af714412a456"
+      "sha256": "57a0b7600a34d110dff227e1d3e230823e4933406e061ba3378214784ddf521e"
     },
     {
       "path": "smt2/causal_v5_allk_semigroup_inductive.smt2",
@@ -137,13 +137,13 @@
     },
     {
       "path": "smt2/clay_v12_0mul_div2205_all65536.smt2",
-      "bytes": 3208,
-      "sha256": "421e591df956fe2062a1ab9c4c33bcf4df18bcd602cbd61090af0db96374c39b"
+      "bytes": 3207,
+      "sha256": "23723a6cd2183b987567a4b284d1bb7ff58436884c17636c065df0d1f70c6808"
     },
     {
       "path": "smt2/clay_v17_0mul_div46305_all65536.smt2",
-      "bytes": 4343,
-      "sha256": "4ddaffc555e2ff72758550b41540634be578f84ae525358ab5b6cbee4a1a613d"
+      "bytes": 4342,
+      "sha256": "081285af33c8e560d1833b758aad780b67ca592a5813df6790a853a68ca757ae"
     },
     {
       "path": "smt2/fr05_div50421_0mul_all65536_bwz.smt2",
@@ -152,8 +152,8 @@
     },
     {
       "path": "smt2/fr05_ym4d_all13_multiscale_master_z3.smt2",
-      "bytes": 9320,
-      "sha256": "67a5c4cf0075d01ca27df6d8b43da10ce7a62aeb185783ba6841fa1c3b1ccbb9"
+      "bytes": 9296,
+      "sha256": "5b9a461d2feb170aa653b7448db5d835e201f08ad3b2ae54937342b8c281e9a0"
     },
     {
       "path": "smt2/theorem_4color_2core_surface_all13_z3.smt2",
@@ -167,13 +167,13 @@
     },
     {
       "path": "smt2/theorem_all13_unified_multiscale_ym4d_master_z3.smt2",
-      "bytes": 10009,
-      "sha256": "0bb5fd13c8401f46fbc2240fc76a7f011bf4c8427d3a9b278ec30425256b1ca5"
+      "bytes": 9992,
+      "sha256": "b544ce3a973d8f320c93a1468af3ce8773924f00f0705c133c2aed085967f5ec"
     },
     {
       "path": "smt2/theorem_all_compact_simple_g_and_center_quotient_lift_z3.smt2",
-      "bytes": 29721,
-      "sha256": "2227282ed773ef4e53417bb559d94f836e928c5e02cdb2367424856d59944abb"
+      "bytes": 29685,
+      "sha256": "ae2a38066ee51d3624c569676ec145c85e974a01184f0a35f20f1943dd63d50d"
     },
     {
       "path": "smt2/theorem_w1_curved_frd_bkar_mayer_os03_all13_z3.smt2",
@@ -202,13 +202,13 @@
     },
     {
       "path": "smt2/theorem_ym4d_transfer_operator_relay_bwz.smt2",
-      "bytes": 4522,
-      "sha256": "15ef13f9c09614847bd55a9edfe6e0ba758107c5f5cc4f1ee5e65fda7f059a83"
+      "bytes": 6894,
+      "sha256": "fc81e906dd9d62876fc0aa80695ea181422429e8030de94c326f67d16f96bf07"
     },
     {
       "path": "smt2/theorem_ym4d_transfer_operator_relay_z3.smt2",
-      "bytes": 9691,
-      "sha256": "43e47cf23195032dd31b4b3ffdc2c8430e01aaacf635501ef92483f75f326ae3"
+      "bytes": 12244,
+      "sha256": "3a122409f45eeae5e2ca9aed7de2cb289728f99ec52f231a76b43bb98b9b6bf8"
     },
     {
       "path": "smt2/ym24_theorems.smt2",

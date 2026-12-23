@@ -183,7 +183,7 @@
 (pop)
 
 ; --- BLOCK 7: Autonomous QRSI Discovery — Upgraded P35 Positive-Character Cone Radii ---
-; Verifies exact rational P35 basin upgrade discovered autonomously by Ring-0 QRSI (#268):
+; Verifies exact rational P35 positive-character cone basin radii:
 ;   eps_half = 259657/1000000 > 1/4 satisfies (1+t)^4 <= 3*(1-t)^12  (theta <= 1/2),
 ;   eps_max  = 312840/1000000 > 1/4 satisfies (1+t)^4 <  5*(1-t)^12  (theta < 1, 1.566x larger t-basin)!
 (push)

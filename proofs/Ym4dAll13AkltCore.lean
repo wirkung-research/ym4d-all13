@@ -1,10 +1,10 @@
 /-
   Copyright (c) 2026 David Tom Foss (DT-Foss / Wirkung Inc., https://x.com/fossdt).
   License: PolyForm-Noncommercial-1.0.0
-  Frontier Release FR-05: wirkung-research/ym4d-all13-aklt (Wave-7 Formal Core)
+  Frontier Release FR-05: wirkung-research/ym4d-all13 (Formal Core)
 
   Ym4dAll13AkltCore.lean — Pure Lean 4.36.0 `Init`-Core Constructive Proof Suite
-  for All-13 Compact Simple Lie Group 4D Lattice Yang-Mills (YM23–YM40, PRIM-99..125),
+  for All-13 Compact Simple Lie Group 4D Lattice Yang-Mills,
   Theorem U (Chebyshev-II Dirichlet Isomorphism unifying Non-Normal YM4D RG,
   Hausdorff-OS2 Shifted-Hankel Spectral-Gap Positivity, and Q23 Weighted Knabe-SOS),
   Exhaustive 0-MUL `div50421`, Gauge-Orbit Quotient O'Neill / E172 / PVM Gluing,
@@ -408,7 +408,7 @@ theorem os2_shifted_hankel_farkas_refutes_massless
   omega
 
 /-- ALL-K `OS4` MULTISCALE RG CONTINUUM MASS-GAP SURVIVAL THEOREM (`a_K = 2^{-K} → 0`):
-    If the scale-indexed lattice mass sequence satisfies the `PRIM-102` Zone-C TCB Schema-12
+    If the scale-indexed lattice mass sequence satisfies the multiscale
     coarsening relay `m_{k+1} ≥ 2 * m_k - delta0` with `delta0 < m_0`, then for EVERY RG depth `K : Nat`:
       `m_K ≥ 2^K * (m_0 - delta0) + delta0 > 0`,
     proving uniform strictly positive physical mass `m_phys = 2^K * m_lat(K) ≥ m_0 - delta0 > 0`
@@ -1279,7 +1279,7 @@ theorem fr05_p8_ym27_frechet_and_vortex_certified :
      (56848656269 - 26751156719) * 10000 < 4401 * 68719476736) := by
   decide
 
-/-- ALL-`θ` 1-LINK GEODESIC RAY EXTENSION OF O'NEILL `GeoFull` `(A+T)` (`#331` + `YM25-OP1-BE`):
+/-- ALL-`θ` 1-LINK GEODESIC RAY EXTENSION OF O'NEILL `GeoFull` `(A+T)`:
     For EVERY `V = L^4 ≥ 81` and EVERY `s = sin^2(θ/2) = sNum/sDen ∈ (0, 1]`,
     `λ_min((A+T)|_hor)(U^(θ)) ≥ (V-1)/(4Vs) ≥ (V-1)/(4V)` and `β*_Wilson(U^(θ)) ≥ (3V-1)/(12V) > 1/6`! -/
 theorem fr05_p8_oneill_all_theta_ray (V sNum sDen : Int)

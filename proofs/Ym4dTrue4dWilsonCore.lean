@@ -290,7 +290,7 @@ theorem ym4d_su2_sd_3_iff_6_exact
                           Exact Farkas/SOS Bootstrap Suite
     ============================================================================ -/
 
-/-- EXACT 6-STAPLE QUATERNION NORM IDENTITY FOR `F_0`-COLOR HAAR INTEGRATION (`#298`):
+/-- EXACT 6-STAPLE QUATERNION NORM IDENTITY FOR `F_0`-COLOR HAAR INTEGRATION:
     For the 6 staples `p1, m1, p2, m2, p3, m3 ∈ SU(2)` around any link `e ∈ F_0`
     (3 antipodal coplanar pairs `(p_i, m_i)` and 12 orthogonal chair pairs),
     the exact squared radius `R_e^2 = ‖p1 + m1 + p2 + m2 + p3 + m3‖^2` equals:
@@ -319,7 +319,7 @@ theorem ym4d_f0_stieltjes_r_sq_from_quats
   simp only [qDot_add_left, qDot_add_right]
   omega
 
-/-- FIRST-PRINCIPLES QUATERNION PROOF OF THE `W(B_3)` `7×7` 4D OPEN-PATH INEQUALITIES (`#295`):
+/-- FIRST-PRINCIPLES QUATERNION PROOF OF THE `W(B_3)` `7×7` 4D OPEN-PATH INEQUALITIES:
     Given a link `e` and its 6 unit staples `p1, m1, p2, m2, p3, m3 ∈ SU(2)` (`‖·‖^2 = D`),
     with average plaquette `sumW11 = ⟨e, ∑ S_a⟩`, coplanar sum `sumW12 = ∑_{i=1}^3 ⟨p_i, m_i⟩`,
     and orthogonal chair sum `sumWCh = ∑_{12 orth pairs} ⟨S_a, S_b⟩`, proves unconditionally:
@@ -382,7 +382,7 @@ theorem ym4d_wb3_7x7_open_path_from_quats
     rw [hs3, hs1, hd31] at h31
     omega
 
-/-- EXACT 4D HYPERPLANE `OS2` MIRROR-PLANE GRAM `G_OS2^(4) ⪰ 0` (`#298`):
+/-- EXACT 4D HYPERPLANE `OS2` MIRROR-PLANE GRAM `G_OS2^(4) ⪰ 0`:
     `det [[w12, 4*wCh], [4*wCh, 4*(D + w12 + 2*wCh)]] ≥ 0`
     `⟺ w12 * (D + w12 + 2*wCh) - 4*wCh^2 ≥ 0`.
     Proves BOTH:
@@ -449,7 +449,7 @@ theorem ym4d_hyperplane_os2_g4_strictly_sharper
       omega
 
 /-- FIRST-PRINCIPLES QUATERNION PROOF OF THE EXACT SHARP `S_3` 3-CUBE `6×6` `C_6`-CIRCULANT
-    OPEN-PATH GRAM BOUNDS (`#304/#306/#307/#308/#313` — ZERO PSD-matrix axiom!):
+    OPEN-PATH GRAM BOUNDS (ZERO PSD-matrix axiom!):
     On the 6 directed length-3 paths `(0,0,0) → (1,1,1)` of `[0,1]^3` ordered around the
     permutohedron 6-cycle `C_6`:
       `q0=(1,2,3), q1=(2,1,3), q2=(2,3,1), q3=(3,2,1), q4=(3,1,2), q5=(1,3,2)`
@@ -537,7 +537,7 @@ theorem ym4d_s3_3cube_c6_circulant_from_quats
     have aC := hQuadAlt q2 q3 q5 q0 h2 h3 h5 h0
     omega
 
-/-- EXACT SHARP `S_3` 3-CUBE COROLLARY FOR SYMMETRIC EXPECTATION VALUES (`#304/#307/#308/#313`):
+/-- EXACT SHARP `S_3` 3-CUBE COROLLARY FOR SYMMETRIC EXPECTATION VALUES:
     Under `S_3` symmetry (`sumW11 = 6*w11`, `sumWCh = 6*wCh`, `sumWCr = 3*wCr`), the 4 eigenvalues yield:
       `|w_crown - w_{1×1}| ≤ D - w_chair`  AND  `|2*w_{1×1} + w_crown| ≤ D + 2*w_chair`. -/
 theorem ym4d_s3_3cube_sharp_sym_bounds (D w11 wCh wCr : Int)
@@ -549,14 +549,14 @@ theorem ym4d_s3_3cube_sharp_sym_bounds (D w11 wCh wCr : Int)
     (2 * w11 + wCr ≤ D + 2 * wCh ∧ -(2 * w11 + wCr) ≤ D + 2 * wCh) :=
   ⟨⟨by omega, by omega⟩, ⟨by omega, by omega⟩⟩
 
-/-- EXACT `S_4` 4-CUBE `[0,1]^4` `24×24` OPEN-PATH ROW MULTIPLICITY PARTITION (`#313`):
+/-- EXACT `S_4` 4-CUBE `[0,1]^4` `24×24` OPEN-PATH ROW MULTIPLICITY PARTITION:
     `1 I + 3 w_{1×1} + 4 w_{chair} + 2 w_{crown} + (1+2+4+2+3+1+1) [all 7 genuine 4D L=8 orbits] = 24`! -/
 theorem ym4d_s4_4cube_24x24_row_multiplicity_sum :
     1 + 3 + 4 + 2 + (1 + 2 + 4 + 2 + 3 + 1 + 1) = 24 := by
   decide
 
 /-- EXACT 4D L=∞ DIAGONAL-`OS2` (`x_1 = x_2`) + AXIS-`OS2` + 4D SCHWINGER–DYSON
-    UNIVERSAL ALL-`β` PLAQUETTE UPPER BOUND (`#295`, 0 Monte Carlo, 0 2D surrogate!):
+    UNIVERSAL ALL-`β` PLAQUETTE UPPER BOUND (0 Monte Carlo, 0 2D surrogate!):
     Proves unconditionally for ALL `β = bNum/bDen > 0`:
       `2 * bNum * w11^2 + bDen * D * w11 ≤ 2 * bNum * D^2`
     (equivalently `w_{1×1}(β) ≤ (-1 + √(1 + 16β^2)) / (4β)` for true 4D L=∞ SU(2) Wilson YM!). -/
@@ -601,7 +601,7 @@ theorem ym4d_diagonal_os2_all_beta_plaquette_upper
   omega
 
 /-- EXACT 4D `OS2_Hyp_StapleLink_6x6` + `OS2_Diag_StapleLink_5x5` + `F_0`-STIELTJES CHORD
-    ALL-`β` STRICTLY POSITIVE PLAQUETTE LOWER BOUND (`#322` `@neon-qrsi-w9`, ZERO MC, ZERO 2D surrogate!):
+    ALL-`β` STRICTLY POSITIVE PLAQUETTE LOWER BOUND (ZERO MC, ZERO 2D surrogate!):
     Because `U_e^†` lies IN both mirror planes (`x_1 = 0` and `x_1 = x_2`), the matrix `OS2` Gram
     conditions enforce `w_{1×2} ≥ w_{1×1}^2` and `w_{chair} ≥ w_{1×1}^2` for ALL `β > 0`.
     Consequently:
@@ -667,7 +667,7 @@ theorem ym4d_os2_staplelink_f0_stieltjes_pos_plaquette_lower
       rw [Int.mul_neg] at hp; omega
     omega
 
-/-- EXACT `F_0`-HAAR 2ND MOMENT = 4D `L=4` SCHWINGER–DYSON IDENTITY (`#319` `@neon-math-w9`):
+/-- EXACT `F_0`-HAAR 2ND MOMENT = 4D `L=4` SCHWINGER–DYSON IDENTITY:
     Integrating `e ∈ F_0` over `S^3` yields `⟨(∑_{a=1}^6 w_{p_a})^2⟩ = ⟨R_e^2⟩ - (18/β)*w_{1×1}`.
     Substituting `⟨(∑ w_{p_a})^2⟩ = 6*wSq + 6*wCop + 24*wOrth` and `⟨R_e^2⟩ = 6*D + 6*w12 + 24*wCh`
     reproduces the exact 4D 6-staple Schwinger–Dyson equation `3*w_{1×1} = β*(...)` identically! -/
@@ -695,7 +695,7 @@ theorem ym4d_f0_haar_second_moment_iff_4d_sd
     have hEq := congrArg (fun z => 6 * z) hSD
     omega
 
-/-- EXACT `F_0`-COLOR HAAR INTEGRATION DYSON–STIELTJES SQUARE-ROOT-FREE GAUSS CF SANDWICH (`#298`):
+/-- EXACT `F_0`-COLOR HAAR INTEGRATION DYSON–STIELTJES SQUARE-ROOT-FREE GAUSS CF SANDWICH:
     `C_2(β, X) = 6βX / (24 + β^2 X) < C_3(β, X) = βX(48 + β^2 X)/(192 + 12 β^2 X) < C_1(β, X) = βX/4`
     for ALL `β > 0, X > 0`! -/
 theorem ym4d_f0_stieltjes_gauss_cf_order (beta X : Nat) (hb : 0 < beta) (hX : 0 < X) :
@@ -938,7 +938,7 @@ theorem ym4d_exact_farkas_dual_cert_lower
   omega
 
 /-- EXACT `Q36` (`2^36 = 68719476736`) TRUE-4D `L = ∞` `SU(2)` WILSON BOOTSTRAP CERTIFICATE
-    (`#342` `@neon-qrsi-w9`, `7` exact 4D SDs incl. `SD_plaq_2w`, `106/196` `W(B_4)` orbits,
+    (`7` exact 4D SDs incl. `SD_plaq_2w`, `106/196` `W(B_4)` orbits,
      `22/23` LMI blocks, `F_0`-Stieltjes, `OS2_Hyp/Diag_StapleLink`, `W12-A2`, `3`-Sheet Jensen;
      ZERO 2D surrogate, ZERO Monte Carlo, `HW_FP === 0`):
     Proves unconditionally over `Nat` (ZERO axioms!):
@@ -967,7 +967,7 @@ theorem ym4d_true4d_core5_q36_beats_ym23_exact :
      (56848656269 - 26751156719) * 10000 < 4401 * Q) := by
   decide
 
-/-- EXACT `[0,2]^4 = P_3^4` KÜNNETH–HODGE TRACE IDENTITY (`#341` `@neon-math-w9`):
+/-- EXACT `[0,2]^4 = P_3^4` KÜNNETH–HODGE TRACE IDENTITY:
     `∑ λ_i = 6*2 + 8*3 + 15*4 + 24*5 + 18*6 + 24*7 + 18*8 + 8*9 + 12*10 + 3*12 = 864 = 4 * 216`! -/
 theorem kunneth_hodge_p3_4_trace_864_exact :
     6 * 2 + 8 * 3 + 15 * 4 + 24 * 5 + 18 * 6 + 24 * 7 + 18 * 8 + 8 * 9 + 12 * 10 + 3 * 12 = 4 * 216 := by
@@ -980,7 +980,7 @@ theorem kunneth_hodge_p3_4_trace_864_exact :
                             & `E172` Full-Algebra Spectral Exclusion)
     ============================================================================ -/
 
-/-- EXACT 4-PARTITE DECOUPLING OF THE `[0,2]^4` CROSS-POLYTOPE `K_{2,2,2,2}` (`#299/#300`):
+/-- EXACT 4-PARTITE DECOUPLING OF THE `[0,2]^4` CROSS-POLYTOPE `K_{2,2,2,2}`:
     Because antipodal spokes `(p1, m1)` share ZERO plaquettes on `K_{2,2,2,2}`,
     the 24-plaquette Wilson action splits additively into:
       `2*⟨p1, J_+⟩ + 2*⟨m1, J_-⟩ + S_{K_{2,2,2}}(p2, m2, p3, m3, p4, m4)`
@@ -1006,7 +1006,7 @@ theorem k2222_four_partite_bessel_decoupling (p1 m1 p2 m2 p3 m3 p4 m4 : Quat) :
   simp only [qDot_add_left, qDot_add_right]
   omega
 
-/-- EXACT GAUGE-INVARIANT QUOTIENT PUSHFORWARD `G(bar B)` CHANNEL SUPPRESSION (`#300/#318`):
+/-- EXACT GAUGE-INVARIANT QUOTIENT PUSHFORWARD `G(bar B)` CHANNEL SUPPRESSION:
     Schur orthogonality eliminates the open Spin-1/2 boundary channel identically.
     Even with the exact rational 3rd Gauss CF upper convergent `C_3(5/2) = 1085 / 2136 ≥ I_2(5/2)/I_1(5/2)`
     (ZERO Monte Carlo, ZERO floating-point!), the 6-neighbor closed-plaquette surface channel
@@ -1020,7 +1020,7 @@ theorem gauge_inv_quotient_spin_half_suppression :
   decide
 
 /-- EXACT ALL-`L` (`∀ V = L^4 ≥ 81`) & `L = ∞` O'NEILL `GeoFull` `(A+T)` `π`-DEFECT THEOREM
-    (`#314` `@strike-neon-2-w9` + `#316/#330` `@strike-carbon-2-w10`, ZERO Integrals, ZERO MC, ZERO Pins!):
+    (ZERO Integrals, ZERO MC, ZERO Pins!):
     Combined with the TRUE sharp universal `YM25-OP1-BE` bound `|H_{1,-}| ≤ 3`
     (`1/2 + c_AT - 3β ≥ 0 ⟹ β*_Wilson ≥ (1 + 2 c_AT)/6 > 1/6`, 100% consistent with
     `ym_L3_geofull_exact_rational_S3Q_counterexample.json` where `β*(U_cex) ≤ 0.28090`!),
@@ -1062,17 +1062,17 @@ theorem oneill_geofull_pi_defect_all_L_exact_cancellation (V tNum tDen : Int)
       congr 1; omega
     omega
 
-/-- Exact 4D `W(B_4)` nearest-neighbor Green's function identity (`L = ∞` on `Z^4`, `#298`):
+/-- Exact 4D `W(B_4)` nearest-neighbor Green's function identity (`L = ∞` on `Z^4`):
     `∑_{i=1}^8 (G_0(0) - G_0(±e_i)) = 1 ⟹ 8*(G_0(0) - G_0(e_1)) = 1` (`G_0(0) - G_0(e_1) ≡ 1/8`),
     and exact Sherman–Morrison–Woodbury Rank-2 edge resistance:
-      `(e_x - e_y)^T G_0 (e_x - e_y) = 2*(G_0(0) - G_0(e_1)) ≡ 1/4` (`#303`)! -/
+      `(e_x - e_y)^T G_0 (e_x - e_y) = 2*(G_0(0) - G_0(e_1)) ≡ 1/4`! -/
 theorem lattice_4d_green_nn_diff_and_smw_resistance (D g0 g1 : Int)
     (hLap : (g0 - g1) + (g0 - g1) + (g0 - g1) + (g0 - g1) +
             (g0 - g1) + (g0 - g1) + (g0 - g1) + (g0 - g1) = D) :
     8 * (g0 - g1) = D ∧ 4 * (2 * (g0 - g1)) = D :=
   ⟨by omega, by omega⟩
 
-/-- O'Neill `GeoFull` Joint `(A + T)` Global Quotient Curvature Theorem (`YM25-OP1-BE`, `#330`):
+/-- O'Neill `GeoFull` Joint `(A + T)` Global Quotient Curvature Theorem:
     Under the true sharp universal bound `|H_{1,-}| ≤ 3` (`1/2 + c_AT - 3β ≥ 0`),
     ANY strictly positive quotient curvature `c_AT = cNum / cDen > 0` yields
     `β*_Wilson ≥ (1 + 2*c_AT)/6 > 1/6`, strictly exceeding the 1-link Bakry–Émery wall `1/6`
@@ -1089,7 +1089,7 @@ theorem oneill_geofull_pi_defect_l3_l4_l5_monotone_margin :
     2705 * (6 * 1000000) < (1000000 + 2 * 311666) * 10000 := by
   decide
 
-/-- ALL-`θ` 1-LINK GEODESIC RAY EXTENSION OF O'NEILL `GeoFull` `(A+T)` (`#331` `@strike-neon-2-w9`):
+/-- ALL-`θ` 1-LINK GEODESIC RAY EXTENSION OF O'NEILL `GeoFull` `(A+T)`:
     Because `4*sin^2(θ/2) * (G_θ)_{y0,y0} ≡ 4V/(3V+1)` is EXACTLY `θ`-independent for every
     `θ ∈ (0, π]` (with `s = sin^2(θ/2) = sNum/sDen ∈ (0, 1]`), proves unconditionally over `Z`:
       `λ_min((A+T)|_hor)(U^(θ)) ≥ (V - 1) / (4 * V * s) ≥ (V - 1) / (4 * V) ≥ 20 / 81`
@@ -1111,7 +1111,7 @@ theorem oneill_geofull_all_theta_1link_ray_exact (V sNum sDen : Int)
   rw [hRay]
   omega
 
-/-- `W12-A1/A2/A3` `π`-FREE ALL-`β` `L = ∞` `0^{++}` SCALAR GLUEBALL VARIANCE POSITIVITY (`#332`):
+/-- `π`-FREE ALL-`β` `L = ∞` `0^{++}` SCALAR GLUEBALL VARIANCE POSITIVITY:
     Strictly positive polynomial denominators & numerators for ALL rational `β = bNum/bDen > 0`:
       - `SU(2)`: `Var_β^∞(w) ≥ 81 / (10^6 * β^2 * (3 + 6β)^2) > 0`
       - `SU(3)`: `Var_β^∞(Re w) ≥ 1 / (3844000000 * β^4 * (16 + 12β)^2) > 0` -/
@@ -1274,7 +1274,7 @@ private theorem binomSum_step (n a : Nat) :
     rw [hPow]
     omega
 
-/-- EXACT `49×` SUBSET-PEIERLS BINOMIAL FACTORIZATION THEOREM (`∀ N, a : Nat`, `#297/#298`):
+/-- EXACT `49×` SUBSET-PEIERLS BINOMIAL FACTORIZATION THEOREM (`∀ N, a : Nat`):
     `∑_{k=0}^N C(N, k) * a^k = (1 + a)^N`, eliminating the `49×` factor from the large-field exponent! -/
 theorem subset_peierls_binomial_identity (N a : Nat) :
     binomSum N a N = (1 + a) ^ N := by
@@ -1287,7 +1287,7 @@ theorem subset_peierls_binomial_identity (N a : Nat) :
       rw [binom_gt_zero (Nat.lt_succ_self n), Nat.zero_mul, Nat.add_zero]
     rw [hLast, ih, Nat.pow_succ, Nat.mul_add, Nat.mul_one, Nat.mul_comm ((1 + a) ^ n) a]
 
-/-- EXACT DYADIC SCHUR-QUOTIENT FIBRATION CONDITION-NUMBER COLLAPSE (`#303`):
+/-- EXACT DYADIC SCHUR-QUOTIENT FIBRATION CONDITION-NUMBER COLLAPSE:
     Splitting `[m_H, M_H]` into dyadic Schur fibers with `M_s ≤ 2 * m_s` (`κ_s ≤ 2`)
     uniformly enforces `θ_s = (M_s - m_s) / (M_s + m_s) ≤ 1/3` (`3*(M_s - m_s) ≤ M_s + m_s`),
     eliminating the `~10^{11}` global Chebyshev `W_FRD` blow-up! -/
@@ -1295,7 +1295,7 @@ theorem dyadic_schur_qfib_theta_collapse (mS MS : Nat) (hLo : mS ≤ MS) (hDyadi
     3 * (MS - mS) ≤ MS + mS := by
   omega
 
-/-- EXACT `K_{2,2,2,2}` CONNECTED-EVEN SPARSE-WICK `103.94×` REDUCTION (`#313`):
+/-- EXACT `K_{2,2,2,2}` CONNECTED-EVEN SPARSE-WICK `103.94×` REDUCTION:
     Out of `24^4 = 331,776` plaquette 4-tuples, `4,128` have even spoke parity (`80.37×`)
     and `3,192` are connected-even (`103.94×` reduction over scalar triangle inequality)! -/
 theorem k2222_sparse_wick_exact_reduction :
@@ -1303,7 +1303,7 @@ theorem k2222_sparse_wick_exact_reduction :
   decide
 
 /-- `Gen-14` ALL-13 LIE-GROUP `Q2400Iv` UV COMPRESSION & `W19-LF-SF-INDUCT` SPECTRAL RADIUS `< 1/2`
-    (`#331` `@strike-neon-2-w9` + `#332` `@carbon-arch-w9`):
+    (Full-Quotient O'Neill Curvature & All-`β` Glueball Variance):
       (1) Exact All-13 `sum_k` compression: `1462` (`Gen-0`) `→ 320` (`Gen-13`) `→ 269` (`Gen-14 DMS`)
           `→ 266` (`Gen-14 QFib`, `+108` extra bits over `Gen-13`, `+2,392` bits over `Gen-0`!).
       (2) Exact `W19-LF-SF-INDUCT` 2×2 coupled LF/SF matrix `M_fb = [[2/5, 1/10], [1/20, 1/4]]`:
@@ -1329,7 +1329,7 @@ theorem w19_lf_sf_charpoly_pos_above_4281 (lNum : Int) (hl : 4281 ≤ lNum) :
   rw [hBase, hStep]
   omega
 
-/-- EXACT KÜNNETH-HODGE COERCIVITY SPECTRUM ON `R_0 = P_4 × P_2^3` & `[0,2]^4 = P_3^4` (`#318`):
+/-- EXACT KÜNNETH-HODGE COERCIVITY SPECTRUM ON `R_0 = P_4 × P_2^3` & `[0,2]^4 = P_3^4`:
     Switching from Axial-Tree (`m_H = 19/200 = 0.095, M_H = 24.054`) to orthogonal `GeoFull`
     Hodge gauge `ker(d_0^T)` yields exact closed-form Künneth spectra:
       (1) On `R_0` (rank `41 = 3+6+6+3+8+3+6+3+3`):

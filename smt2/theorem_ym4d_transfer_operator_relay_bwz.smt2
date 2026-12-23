@@ -2,7 +2,7 @@
 ; SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 ;
 ; theorem_ym4d_transfer_operator_relay_bwz.smt2
-; 7 Fast Bit-Exact QF_BV UNSAT Obligations (Bitwuzla) for the 4D Wilson
+; 10 Fast Bit-Exact QF_BV UNSAT Obligations (Bitwuzla) for the 4D Wilson
 ; Transfer-Operator Multiscale Relay (§8.3 & §6.4).
 
 (set-logic QF_BV)
@@ -128,6 +128,54 @@
 (assert (or
   (bvuge (bvmul G0 (_ bv1000011 64)) (bvmul (_ bv11 64) D))
   (bvuge (bvmul D Bcons2) (bvmul (bvsub D Atot) G0))
+))
+(check-sat)
+(pop 1)
+
+; 9. Bit-Exact 64-bit Volume-Uniform Cell-Wise Dirichlet Summation Step (Zero L^3 Factor)
+(push 1)
+(declare-const ErefP (_ BitVec 64)) (declare-const EtildeP (_ BitVec 64))
+(declare-const eRefB (_ BitVec 64)) (declare-const eTildeB (_ BitVec 64))
+(declare-const VrefP (_ BitVec 64)) (declare-const VtildeP (_ BitVec 64))
+(declare-const vRefB (_ BitVec 64)) (declare-const vTildeB (_ BitVec 64))
+(assert (bvule ErefP (_ bv511 64))) (assert (bvule EtildeP (_ bv511 64)))
+(assert (bvule eRefB (_ bv511 64))) (assert (bvule eTildeB (_ bv511 64)))
+(assert (bvule VrefP (_ bv511 64))) (assert (bvule VtildeP (_ bv511 64)))
+(assert (bvule vRefB (_ bv511 64))) (assert (bvule vTildeB (_ bv511 64)))
+; Local volume-independent ratio rLoLoc / Dr = (2^10 - 1) / 2^10, rHiLoc / Dr = (2^10 + 1) / 2^10
+; Written additively: 2^10 * eRef <= 2^10 * eTilde + eRef  and  2^10 * vTilde <= 2^10 * vRef + vRef
+(assert (bvule (bvshl ErefP (_ bv10 64)) (bvadd (bvshl EtildeP (_ bv10 64)) ErefP)))
+(assert (bvule (bvshl eRefB (_ bv10 64)) (bvadd (bvshl eTildeB (_ bv10 64)) eRefB)))
+(assert (bvule (bvshl VtildeP (_ bv10 64)) (bvadd (bvshl VrefP (_ bv10 64)) VrefP)))
+(assert (bvule (bvshl vTildeB (_ bv10 64)) (bvadd (bvshl vRefB (_ bv10 64)) vRefB)))
+(assert (or
+  (bvugt (bvshl (bvadd ErefP eRefB) (_ bv10 64))
+         (bvadd (bvshl (bvadd EtildeP eTildeB) (_ bv10 64)) (bvadd ErefP eRefB)))
+  (bvugt (bvshl (bvadd VtildeP vTildeB) (_ bv10 64))
+         (bvadd (bvshl (bvadd VrefP vRefB) (_ bv10 64)) (bvadd VrefP vRefB)))
+))
+(check-sat)
+(pop 1)
+
+; 10. Bit-Exact 64-bit Full-Spectrum Dichotomy (w > 0 vs w = 0) & All-13 Coarse/Hodge Separation r > 7/8 > 1/8
+(push 1)
+(declare-const D (_ BitVec 64))
+(declare-const lamN (_ BitVec 64))
+(declare-const rN (_ BitVec 64))
+(declare-const w (_ BitVec 64))
+(declare-const normSq (_ BitVec 64))
+(assert (bvugt D (_ bv0 64))) (assert (bvule D (_ bv1048576 64)))
+(assert (bvugt rN (_ bv0 64))) (assert (bvult rN D))
+(assert (bvule D (bvshl rN (_ bv3 64))))
+(assert (bvule lamN D))
+(assert (bvugt normSq (_ bv0 64))) (assert (bvule normSq (_ bv1048576 64)))
+(assert (bvule w normSq))
+(assert (=> (bvugt w (_ bv0 64)) (bvule lamN rN)))
+(assert (=> (= w (_ bv0 64)) (bvule (bvshl lamN (_ bv3 64)) D)))
+(assert (or
+  (bvuge (bvmul (_ bv7 64) (_ bv1002516 64)) (bvmul (_ bv8 64) (_ bv1000000 64)))
+  (bvugt lamN rN)
+  (bvuge lamN D)
 ))
 (check-sat)
 (pop 1)

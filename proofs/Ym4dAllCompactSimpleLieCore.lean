@@ -428,7 +428,7 @@ theorem cartan_A_exact_inverse_all_r (r i j : Nat)
     omega
 
 /-- STRICT ENTRYWISE POSITIVITY & UNIFORM `quad_min` ACROSS ALL FOUR INFINITE CLASSICAL SERIES
-    (`#373`: `quad_min(A_r) = 1/(r+1)`, `quad_min(B_r) = 1/4`, `quad_min(C_r) = 1/2`, `quad_min(D_r) = 1/2`):
+    (`quad_min(A_r) = 1/(r+1)`, `quad_min(B_r) = 1/4`, `quad_min(C_r) = 1/2`, `quad_min(D_r) = 1/2`):
     Proved unconditionally for EVERY rank `r -> ∞` and EVERY `(i, j) ∈ {1..r}^2`! -/
 theorem inverse_cartan_gram_uniform_pos_all_classical (r i j : Nat)
     (hi1 : 1 ≤ i) (hir : i ≤ r) (hj1 : 1 ≤ j) (hjr : j ≤ r) :
@@ -630,7 +630,7 @@ private theorem nat_lt_of_mul_lt_mul_right_c {a b c : Nat} (h : a * c < b * c) :
   | Or.inr hge => exact False.elim (Nat.not_lt.mpr (Nat.mul_le_mul_right c hge) h)
 
 /-- EXACT `I_2(ρ)/d_ρ` CANCELLATION FOR FAITHFUL REPRESENTATIONS `ρ` OF ANY QUOTIENT `G = G_tilde / C`
-    (`YM25-OP1-BE` `g_0^2 h^vee > 96` & `YM26` `F_18^*` Skew-Forest `g_0^2 h^vee > 72`, `#386` Block 7):
+    (`g_0^2 h^vee > 96` & `F_18^*` Skew-Forest `g_0^2 h^vee > 72`):
     With `β_canon = β * h^vee * I_2 / d_ρ = 2 * h^vee / g_0^2` (so `g_0^2 * β * I_2 = 2 * d_ρ`),
     proves unconditionally for EVERY `h^vee ≥ 2`, `d_ρ ≥ 2`, `I_2 > 0`, `β > 0`:
       (1) `h^vee * g_0^2 > 96  ↔  h^vee / 2 > 24 * β * I_2 / d_ρ` (`YM25-OP1-BE`),
@@ -693,7 +693,7 @@ theorem all_g_faithful_rep_i2_d_cancellation
   exact ⟨hScale 48, hScale 36⟩
 
 /-- ADJOINT CHARACTER NEGATIVITY BOUNDS FOR ALL `PSU(N)` (`N ≥ 2`) & `Ad(Spin(M))` (`M ≥ 3`)
-    (`#382/#386` Block 12):
+    (Center-Quotient Shell-Tail Closure):
       - `ρ_neg(PSU(N)) = 1 / (N^2 - 1) ≤ 1/3` (`∀ N ≥ 2`), strictly decreasing in `N`,
       - `ρ_neg(Ad(Spin(M))) = 1 / (M - 1) ≤ 1/2` (`∀ M ≥ 3`), strictly decreasing in `M`! -/
 theorem all_g_adjoint_character_negativity_bounds (N N' M M' : Nat)
@@ -734,7 +734,7 @@ theorem ym23_all_N_suN_bakry_emery_and_hs_gap
   exact ⟨by omega, by omega, rfl, rfl⟩
 
 /-- `Satz-Foss` UNIVERSAL KILLING-CARTAN SCALE `x_G = (1/2) * h^vee(G) * C_{2,min}(G) > 0`
-    (`#374` `2 * P_disc(h^vee, C_2) === h^vee * C_2`) FOR EVERY `G : CompactSimpleG`! -/
+    (`2 * P_disc(h^vee, C_2) === h^vee * C_2`) FOR EVERY `G : CompactSimpleG`! -/
 def satzFossScaleNum (G : CompactSimpleG) : Nat :=
   hDual G.tilde * c2MinNum G.tilde
 
@@ -918,7 +918,7 @@ theorem all_g_satz_u_chebyshev_foss_pos (G : CompactSimpleG) (k : Nat) :
     | succ j ih => rw [Int.pow_succ]; exact Int.mul_pos ih hsSqPos
   exact Int.mul_pos (Int.ofNat_lt.mpr (Nat.succ_pos k)) (hPowPos k)
 
-/-- UNIVERSAL `Gen-14` KÜNNETH-HODGE UV CLOSURE (`q_A = 7/960 < 1/132 ⟹ κ_Lip < 1/2`, `#386` Block 8): -/
+/-- UNIVERSAL KÜNNETH-HODGE UV CLOSURE (`q_A = 7/960 < 1/132 ⟹ κ_Lip < 1/2`): -/
 theorem all_g_gen14_uv_frechet_closure_exact :
     7 * 132 < 960 ∧
     324 * (7 * (2 * 960 - 7)) < 5 * ((960 - 7) * (960 - 7)) := by
