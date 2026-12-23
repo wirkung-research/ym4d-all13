@@ -2,7 +2,8 @@
 
 **Author:** David Tom Foss (Wirkung Inc., `https://wirku.ng`, `contact@wirku.ng`)  
 **Date:** December 23, 2026  
-**Version:** `2.2.4`
+**Version:** `2.2.5`  
+**DOI:** `10.5281/zenodo.25553051` (Concept DOI: `10.5281/zenodo.25492461`)
 
 ## Abstract
 
@@ -90,7 +91,7 @@ Table~\ref{tab:proof_architecture} summarizes the interlocking architecture of S
 **Sec.** & **Regime / Chart** & **Exact Mathematical Result Established** & **Formal Gate** \\
 \midrule
 \ref{sec:wilson} & Measure \& Invariants & Unshifted 4D Wilson measure; All-13 Bourbaki--Cartan total order ($3/2 < \dots < 900$); Foss 4-color partition $E(\Z^4) = \bigsqcup_{c=0}^3 F_c$; All-$\beta$ non-triviality ($\pi$-free $0^{++}$ glueball variance); Peter--Weyl tower $g_{2m}(x_G/\beta)$; 10/10 Center-Vortex sandwich. & Lean 4 + Z3 \\
-\ref{sec:ir} & IR ($0 < \beta \le \beta_{\mathrm{IR}}$) & Inductive Young convolution on $G^k$; Foss exhaustive $6^4$ 4-color 2-core closed surfaces ($m=1,2,4\equiv 0$, $m=3\equiv 12$); All-13 IR gap table ($\mathrm{SU}(2)\;0.526\dots E_8\;113.07$); closed All-$L$/All-$\theta$ full-quotient O'Neill ray $\ge 20/81$ ($244/244$ $\mathbb{T}_3^4$ modes SPD, 7-box De-Casteljau). & Lean 4 + Z3 + Zero-FP \\
+\ref{sec:ir} & IR ($0 < \beta \le \beta_{\mathrm{IR}}$) & Direct $2\times$-H\"older / Young-exponent convolution on $G^k$; Foss exhaustive $6^4$ 4-color 2-core closed surfaces ($m=1,2,4\equiv 0$, $m=3\equiv 12$); All-13 IR gap table ($\mathrm{SU}(2)\;0.526\dots E_8\;113.07$); closed All-$L$/All-$\theta$ full-quotient O'Neill ray $\ge 20/81$ ($244/244$ $\mathbb{T}_3^4$ modes SPD, 7-box De-Casteljau). & Lean 4 + Z3 + Zero-FP \\
 \ref{sec:crossover} & Crossover & Frustrated degeneracy diagnosis on hard-pinned $[0,2]^4 \cong K_{2,2,2,2}$; analytical $21\mathrm{D}\to 15\mathrm{D}$ Bessel factorization onto $K_{2,2,2}$; Zero-MC $\mathcal{G}(\bar B)$-quotient pushforward ($6\bar u_1(5/2)^4 \le 0.397056 < 1/\sqrt{6} < 1/2$); thick-slab exclusion ($\bar q < 1/2$, Taylor-SOS threshold $7500/32101 < 1/2$); Krawczyk-CAP ($-17/100 < 0$). & Lean 4 + Z3 + Zero-FP \\
 \ref{sec:loop_stieltjes} & 4D $L=\infty$ Loops & $|W(B_4)|=384$ orbit hierarchy ($1+3+25+238 = 268$ orbits through $L=10$); 7 exact 4D 6-staple/double-wound SD equations; $F_0$ color-Haar Dyson--Stieltjes chain; sharp $S_3/S_4$ PathGrams; `Q36` true-4D $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ dual certificates. & Lean 4 + Zero-FP \\
 \ref{sec:balaban_reshimu} & UV$\to$Crossover & Unshifted K\"unneth--Hodge full-quotient spectrum ($P_{R_0}(H)\equiv 0$, $\kappa_H=(17+6\sqrt{2})/7$, Foss $W_{\mathrm{QFib}}^{\mathrm{HL}} \le 6.8955$); $49\times$ subset-Peierls; $103.94\times$ sparse-Wick ($3{,}192/24^4$); $\sum k_{\mathrm{uv}} = 266$; $4+6$-loop *Reshimu* $\Pi_{\mathrm{loc},L\le 6}$ + 5D Foss-Metric-Flip ($\rho^* = 3$). & Lean 4 + Zero-FP \\
@@ -118,7 +119,7 @@ Each classical obstruction `O1`--`O4` is eliminated by an explicit algebraic rep
 \begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
   \item **Obstruction `O1` (1-Link Poincar\'e Wall at $\beta = 1/(2\sqrt{3**)$ and 1D-Dimer Collapse):}
   Single-link Dobrushin uniqueness and one-dimensional temporal dimer decoupling isolate adjacent plaquettes, collapsing linear feedback $13x/(1-x) < 1 \iff 14x < 1$ onto $\beta \le 6/25 = 0.24$ and the hard single-link Poincar\'e barrier $\beta = 1/(2\sqrt{3}) = 0.28867513\dots$ for 4D $\mathrm{SU}(2)$ Wilson theory.
-  *Resolution:* Partitioning $E(\Z^4) = F_0 \sqcup F_1 \sqcup F_2 \sqcup F_3$ into four reflection-invariant link colors, pairing inductive Young convolution on $G^k$ (Lemma~\ref{lem:young_conv}) with exhaustive $6^4$ 2-core closed-surface enumeration ($m=1,2,4\equiv 0$, $m=3\equiv 12$, Theorem~\ref{thm:ir_4color}), pushes the unconditional infinite-volume IR gap certificate to $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 526/1000$ ($+82.2\%$ beyond $1/(2\sqrt{3})$) and across all thirteen groups up to $\beta_{\mathrm{IR}}(E_8) = 11307/100$ ($+45.5\%$ beyond pre-4-color bounds). Intermediate multi-link refinements already clear $1/(2\sqrt{3})$ directly at $\beta = 2901/10000$ and $\beta = 79/250$.
+  *Resolution:* Partitioning $E(\Z^4) = F_0 \sqcup F_1 \sqcup F_2 \sqcup F_3$ into four reflection-invariant link colors, pairing direct $2\times$-H\"older / Young-exponent convolution on $G^k$ (Lemma~\ref{lem:young_conv}) with exhaustive $6^4$ 2-core closed-surface enumeration ($m=1,2,4\equiv 0$, $m=3\equiv 12$, Theorem~\ref{thm:ir_4color}), pushes the unconditional infinite-volume IR gap certificate to $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 526/1000$ ($+82.2\%$ beyond $1/(2\sqrt{3})$) and across all thirteen groups up to $\beta_{\mathrm{IR}}(E_8) = 11307/100$ ($+45.5\%$ beyond pre-4-color bounds). Intermediate multi-link refinements already clear $1/(2\sqrt{3})$ directly at $\beta = 2901/10000$ and $\beta = 79/250$.
 
   \item **Obstruction `O2` (Discrete Crystallographic Subgroup Freezing):**
   Replacing continuous compact Haar measures on $\mathrm{SU}(2)$ or $\mathrm{SU}(3)$ by finite crystallographic subgroups ($2T, 2O, 2I \subset \mathrm{SU}(2)$, $S(1080) \subset \mathrm{SU}(3)$) induces a first-order bulk freezing transition at fixed critical coupling $\beta_f$ (certified `Z3 UNSAT`), severing discrete transport from the continuum limit.
@@ -370,20 +371,19 @@ Evaluating minimal central weights in each Killing--Cartan family yields $\frac{
 % ============================================================================
 
 
-## Infrared Sector: Inductive Young Convolution, 4-Color 2-Core Surfaces, and O'Neill Quotient Curvature
+## Infrared Sector: Direct $2\times$-Hölder Convolution, 4-Color 2-Core Surfaces, and O'Neill Quotient Curvature
 
 
 % ============================================================================
 
 
-### Inductive Young-Convolution Theorem on \texorpdfstring{$G^k$
-{G\textasciicircum k}}
+### Direct $2\times$-Hölder / Young-Exponent Convolution on $G^k$
 
-In the four-color cluster expansion, integrating out $F_0$-links and gauge-fixing the acyclic axial forest $F_1$ produces polymer weights supported on $k$-plaquette $F_0$-stars whose connected kernels $g_k$ are $k$-fold convolutions of the zero-mean single-plaquette character kernel $\tilde K_t = K_t - 1$ over $G^k$. Standard hypercontractivity incurs an unnecessary exponent shift at small $k \in \{3,\dots,6\}$. The following exact inductive Young inequality on compact Lie groups eliminates that loss completely.
-
+In the four-color cluster expansion, integrating out $F_0$-links and gauge-fixing the acyclic axial forest $F_1$ produces polymer weights supported on $k$-plaquette $F_0$-stars whose connected kernels $g_k$ are $k$-fold convolutions of the zero-mean single-plaquette character kernel $\tilde K_t = K_t - 1$ over $G^k$. Standard hypercontractivity incurs an unnecessary exponent shift at small $k \in \{3,\dots,6\}$. The following elementary, induction-free four-line convolution inequality on compact Lie groups eliminates that loss completely.
 
 
-**lemma (Five-Line Inductive Young Convolution on $G^k$).**
+
+**lemma (Four-Line Direct $2\times$-Hölder / Young-Exponent Convolution on $G^k$).**
 
 
 Let $G$ be any compact Lie group with normalized Haar measure, let $k \ge 2$ and $r \ge 1$, and set $s_k(r) := \frac{kr}{r + k - 1} \in [1, r]$. For the $k$-variable star kernel $g_k(U_1,\dots,U_k) = \int_G \prod_{j=1}^k \tilde K_t(V U_j)\, dV$,
@@ -396,11 +396,12 @@ Let $G$ be any compact Lie group with normalized Haar measure, let $k \ge 2$ and
 
 *Proof.*
 
-For $k = 2$, left-invariance of Haar measure gives $g_2(U_1,U_2) = (\tilde K_t * \tilde K_t^\vee)(U_1^{-1} U_2)$, so Young's convolution inequality on $G$ with $\frac{1}{s} + \frac{1}{s} = 1 + \frac{1}{r}$ ($s = \frac{2r}{r+1}$) yields $\norm{g_2}_{L^r(G^2)} = \norm{\tilde K_t * \tilde K_t^\vee}_{L^r(G)} \le \norm{\tilde K_t}_{L^{2r/(r+1)}(G)}^2$. Inductively, assume~\eqref{eq:young_conv} holds for $k-1$ and write
-\[
-  g_k(U_1,\dots,U_k) \;=\; \int_G \tilde K_t(V U_k) \prod_{j=1}^{k-1} \tilde K_t(V U_j)\,dV.
-\]
-By Young's inequality in the $U_k$ variable with exponents $(p, q)$ satisfying $\frac{1}{p} + \frac{1}{q} = 1 + \frac{1}{r}$, choosing $p = s_k(r) = \frac{kr}{r+k-1}$ gives $q = \frac{k r}{(k-1)r + 1}$, whence $s_{k-1}(q) = \frac{(k-1)q}{q + k - 2} = \frac{kr}{r+k-1} = s_k(r)$. Applying Minkowski's integral inequality and the induction hypothesis on the remaining $k-1$ variables yields $\norm{g_k}_{L^r(G^k)} \le \norm{\tilde K_t}_{L^{s_k(r)}(G)} \cdot \norm{\tilde K_t}_{L^{s_{k-1}(q)}(G)}^{k-1} = \norm{\tilde K_t}_{L^{s_k(r)}(G)}^k$.
+Set $f := |\tilde K_t|$, $s := s_k(r) = \frac{kr}{r+k-1} \in [1, r]$, and $S := \int_G f(W)^s\,dW = \|\tilde K_t\|_{L^s(G)}^s$. For $r = 1$ we have $s = 1$, and the inequality follows immediately by Tonelli's theorem and left-invariance of Haar measure. Assume $r > 1$, so $\frac{r}{r-1}(1 - \frac{s}{r}) = \frac{r - s}{r - 1} = \frac{r}{r + k - 1} = \frac{s}{k}$:
+1. Splitting $\prod_{j=1}^k f(V U_j) = (\prod_{j=1}^k f(V U_j)^{s/r}) \cdot (\prod_{j=1}^k f(V U_j)^{1 - s/r})$ and applying Hölder's inequality in $V$ with conjugate exponents $(r, \frac{r}{r-1})$ gives
+   $$|g_k(U)| \le \left(\int_G \prod_{j=1}^k f(V U_j)^s\,dV\right)^{1/r}\left(\int_G \prod_{j=1}^k f(V U_j)^{s/k}\,dV\right)^{(r-1)/r}.$$
+2. Applying $k$-fold Hölder's inequality with equal exponents $(k,\dots,k)$ and right-invariance of Haar measure to the second factor gives $\int_G \prod_{j=1}^k f(V U_j)^{s/k}\,dV \le \prod_{j=1}^k (\int_G f(V U_j)^s\,dV)^{1/k} = S$.
+3. Raising to the $r$-th power yields $|g_k(U)|^r \le S^{r-1} \int_G \prod_{j=1}^k f(V U_j)^s\,dV$.
+4. Integrating over $(U_1,\dots,U_k) \in G^k$ via Tonelli's theorem and left-invariance of Haar measure gives $\|g_k\|_{L^r(G^k)}^r \le S^{r-1} \int_G \prod_{j=1}^k (\int_G f(V U_j)^s\,dU_j)\,dV = S^{r+k-1}$, whence $\|g_k\|_{L^r(G^k)} \le S^{(r+k-1)/r} = \|\tilde K_t\|_{L^s(G)}^k$.
 
 ∎
 

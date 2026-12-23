@@ -1,9 +1,9 @@
 {
   "repository": "wirkung-research/ym4d-all13",
-  "version": "2.2.3",
+  "version": "2.2.5",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 45,
-  "merkle_root": "fa88d802ad6f2aedcc3860b3eda1242123984f794e2aaa84ca3f296a61f950dd",
+  "merkle_root": "341714911a9c7f7c36ff36a2084929533f46586cce833adee7d00eaca432e010",
   "files": [
     {
       "path": ".gitignore",
@@ -13,12 +13,12 @@
     {
       "path": ".zenodo.json",
       "bytes": 2663,
-      "sha256": "685bcb6abf4f1880dae6b0d912b554a885d53dbea352fd87acb63c5201889d4b"
+      "sha256": "b055087cf310ea755faa1348c81740b5aba61708d30d20d29c3554736dd558f0"
     },
     {
       "path": "CITATION.cff",
       "bytes": 933,
-      "sha256": "f4c9f09bcc4b80ef519266d7b8ac0fa74543204762e5b3205151bddb9db97ac7"
+      "sha256": "78b0c7eb0a2f95560a530bc6a46bc4c16c758064d7fb026b6706704c891a46da"
     },
     {
       "path": "LICENSE",
@@ -27,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12967,
-      "sha256": "76d85b751f7010cbc289c5ac03e2ac8b1302dcc6ef029fec53eedb558108a050"
+      "bytes": 13509,
+      "sha256": "d92205878bee86c4f84be95810f0d47d93d2458c62a639ed43c1f29fe4d0d28b"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
@@ -67,18 +67,18 @@
     },
     {
       "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
-      "bytes": 244181,
-      "sha256": "7baabb5c92c463baaa0e0bbe48f3f7f9f5fe2d5965fda63f0b64b62c7d86f019"
+      "bytes": 244625,
+      "sha256": "45b67bd4ce54a1344a8e9848efe1469cf8dc29f05074fa1cfa415dafd8c7bf89"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
-      "bytes": 1275403,
-      "sha256": "220d23836303debacec03b92abd31455b9605d6863a5d5fa09138694d9f806f2"
+      "bytes": 1276485,
+      "sha256": "586b1d20da604ca72a842f64c65ad107646a9706b66dcdf1180c5dd4ad9073c4"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
-      "bytes": 258273,
-      "sha256": "5cd581dcf7168a4e1fb14d3d4b93ed1c0a13bbff989578da458b6d7e8dab19da"
+      "bytes": 258982,
+      "sha256": "ac7afacf083c502f92665791b1dbbaf3225ebec3bd3a0314a275d59d50f9c12b"
     },
     {
       "path": "proofs/QrsiFr05TheoremUCore.lean",
@@ -128,7 +128,7 @@
     {
       "path": "scripts/verify_catalog.py",
       "bytes": 3461,
-      "sha256": "57a0b7600a34d110dff227e1d3e230823e4933406e061ba3378214784ddf521e"
+      "sha256": "2c028e4634b033b582b322e66359225e92e9091764e86da00274a6a46332c609"
     },
     {
       "path": "smt2/causal_v5_allk_semigroup_inductive.smt2",
