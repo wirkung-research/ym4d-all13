@@ -17,7 +17,7 @@
 ;   Block  9: Problem 2 — Residual-Center N-ality Dichotomy & Centerless PSU(N) Screening rho_neg = 1/(N^2-1) > 0
 ;   Block 10: Alt-Path W1 (E172-Free) — K_{2,2,2} Bessel qBar -> PVM(b=2) -> m_Pade > 3/7 -> 1-Step P35 Entry!
 ;   Block 11: Alt-Path W1 (E172-Free) — General PVM(b, eps) + OS2 Shifted-Hankel Farkas Mass Gap > 0
-;   Block 12: Alt-Path W2 (E172-Free) — O'Neill GeoFull >= 20/81 + Defective BE 0.98 > 1.83 * 0.534
+;   Block 12: Alt-Path W2 (E172-Free) — O'Neill GeoFull >= 20/81 + Defective BE 0.98 > 1.86 * 0.526
 
 (set-logic QF_NRA)
 
@@ -204,7 +204,7 @@
   (< cAT (/ 20.0 81.0))
   (< betaStar (/ 121.0 486.0))
   (<= betaStar (/ 1.0 6.0))
-  (<= (/ 98.0 100.0) (* (/ 183.0 100.0) (/ 534.0 1000.0)))
+  (<= (/ 98.0 100.0) (* (/ 186.0 100.0) (/ 526.0 1000.0)))
 ))
 (check-sat)
 (pop)

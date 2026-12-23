@@ -256,7 +256,7 @@
   (>= (* 14142 14142) (* 2 10000 10000))
   (>= (* 14 10000) (* 2 14142 5))
   (<= 209096 (* 13 15000))
-  (>= (* 8 2516) 1002516)
+  (>= (* 8 4370) 1004370)
   (> (* 7 D D) (* 8 mu1S))
   (> (* 3 D D) (* 4 (- mu1S (* D mu2))))
   (> (* 8 lNext) D)
@@ -264,7 +264,7 @@
 (check-sat)
 (pop 1)
 
-; 18. Concrete All-13 & Spin(8) Margin Closure: (1 - A_tot)*G_0 - B_tot > 0 for C = 1/20000 AND C_cons = 1/2000
+; 18. Concrete All-13 & Tightest-Group Sp(3) Margin Closure: (1 - A_tot)*G_0 - B_tot > 0 for C = 1/20000 AND C_cons = 1/2000
 (push 1)
 (declare-const G0 Int) (declare-const GK Int)
 (define-fun D () Int 2100000000)
@@ -272,10 +272,10 @@
 (define-fun Bcanon4 () Int 8)    ; (8/7) * (1/20000)^2 / (3/4) = 8 / (21*10^8)
 (define-fun Bcons4 () Int 800)   ; (8/7) * (1/2000)^2 / (3/4)  = 800 / (21*10^8)
 (define-fun Bcons2 () Int 1400)  ; 2 * (1/2000)^2 / (3/4)      = 1400 / (21*10^8)
-(assert (>= G0 23099))           ; 23099/(21*10^8) < 11/1000011 <= G_0(Spin(8))
+(assert (>= G0 48298))           ; 48298/(21*10^8) < 23/1000023 <= G_0(Sp(3))
 (assert (<= (- (* (- D Atot) G0) (* D Bcons2)) (* D GK)))
 (assert (or
-  (>= (* 23099 1000011) (* 11 D))
+  (>= (* 48298 1000023) (* 23 D))
   (>= (* D Bcanon4) (* (- D Atot) G0))
   (>= (* D Bcons4) (* (- D Atot) G0))
   (>= (* D Bcons2) (* (- D Atot) G0))
@@ -334,8 +334,8 @@
 (assert (=> (> w 0) (<= lamN rN)))
 (assert (=> (= w 0) (<= (* 8 lamN) D)))
 (assert (or
-  (>= (* 7 1002516) (* 8 1000000))
-  (>= (* 1 1002516) (* 8 1000000))
+  (>= (* 7 1004370) (* 8 1000000))
+  (>= (* 1 1004370) (* 8 1000000))
   (> lamN rN)
   (>= lamN D)
   (<= (- D rN) 0)

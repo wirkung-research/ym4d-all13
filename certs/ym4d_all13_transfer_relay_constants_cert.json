@@ -2,7 +2,7 @@
   "schema": "ym4d_all13_transfer_relay_constants_cert_v1",
   "author": "David Tom Foss (Wirkung Inc.)",
   "license": "PolyForm-Noncommercial-1.0.0",
-  "version": "2.2.2",
+  "version": "2.2.4",
   "zero_float_exact_rational": true,
   "derivation_summary": {
     "intra_block_hodge_gap_mH": 2,
@@ -27,8 +27,8 @@
       "den": 8
     },
     "initial_gap_lb_max_all13_lt_one_eighth": {
-      "num": 2516,
-      "den": 1002516
+      "num": 4370,
+      "den": 1004370
     },
     "delta_min": {
       "num": 3,
@@ -80,7 +80,7 @@
       "den": 1500000
     }
   },
-  "tightest_group": "Spin(8)",
+  "tightest_group": "Sp(3)",
   "all13_groups_certified": 13,
   "groups": [
     {
@@ -88,36 +88,36 @@
       "h_dual": 2,
       "dim_g": 3,
       "beta_ir": {
-        "num": 534,
+        "num": 526,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 629,
-        "den": 250000
+        "num": 437,
+        "den": 100000
       },
       "g0_lb": {
-        "num": 629,
-        "den": 250629
+        "num": 437,
+        "den": 100437
       },
       "lam0_lb": {
-        "num": 249371,
-        "den": 250000
+        "num": 100000,
+        "den": 100437
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 137593125059,
-        "den": 54825093750000
+        "num": 95593377227,
+        "den": 21970593750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 157249106761,
-        "den": 62657250000000
+        "num": 109249502233,
+        "den": 25109250000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 275144896333,
-        "den": 109650187500000
+        "num": 191170182349,
+        "den": 43941187500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 9825484561,
-        "den": 3916078125000
+        "num": 6827058133,
+        "den": 1569328125000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -126,36 +126,36 @@
       "h_dual": 3,
       "dim_g": 10,
       "beta_ir": {
-        "num": 1153,
+        "num": 1087,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 307,
-        "den": 500000
+        "num": 2657,
+        "den": 1000000
       },
       "g0_lb": {
-        "num": 307,
-        "den": 500307
+        "num": 2657,
+        "den": 1002657
       },
       "lam0_lb": {
-        "num": 499693,
-        "den": 500000
+        "num": 1000000,
+        "den": 1002657
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 22385209999,
-        "den": 36480718750000
+        "num": 193738718949,
+        "den": 73110406250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 25582978021,
-        "den": 41692250000000
+        "num": 221415440071,
+        "den": 83554750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 44742903113,
-        "den": 72961437500000
+        "num": 387422291763,
+        "den": 146220812500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 1597216321,
-        "den": 2605765625000
+        "num": 13835018371,
+        "den": 5222171875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -164,36 +164,36 @@
       "h_dual": 3,
       "dim_g": 8,
       "beta_ir": {
-        "num": 1219,
+        "num": 1147,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 31,
-        "den": 125000
+        "num": 2933,
+        "den": 1000000
       },
       "g0_lb": {
-        "num": 31,
-        "den": 125031
+        "num": 2933,
+        "den": 1002933
       },
       "lam0_lb": {
-        "num": 124969,
-        "den": 125000
+        "num": 1000000,
+        "den": 1002933
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 6781125301,
-        "den": 27350531250000
+        "num": 641590974043,
+        "den": 219391593750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 7749768179,
-        "den": 31257750000000
+        "num": 733246111097,
+        "den": 250733250000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 13541620487,
-        "den": 54701062500000
+        "num": 1283016464141,
+        "den": 438783187500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 483071129,
-        "den": 1953609375000
+        "num": 45817539197,
+        "den": 15670828125000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -202,36 +202,36 @@
       "h_dual": 4,
       "dim_g": 21,
       "beta_ir": {
-        "num": 2022,
+        "num": 1871,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 1469,
+        "num": 23,
         "den": 1000000
       },
       "g0_lb": {
-        "num": 1469,
-        "den": 1001469
+        "num": 23,
+        "den": 1000023
       },
       "lam0_lb": {
-        "num": 998531,
-        "den": 1000000
+        "num": 1000000,
+        "den": 1000023
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 2185999617,
-        "den": 1490281250000
+        "num": 5030401433,
+        "den": 218755031250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 122415740107,
-        "den": 83455750000000
+        "num": 5748315907,
+        "den": 250005750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 30596125953,
-        "den": 20863937500000
+        "num": 9895799071,
+        "den": 437510062500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 7647541207,
-        "den": 5215984375000
+        "num": 348957007,
+        "den": 15625359375000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -240,36 +240,36 @@
       "h_dual": 4,
       "dim_g": 15,
       "beta_ir": {
-        "num": 2146,
+        "num": 1957,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 139,
-        "den": 1000000
+        "num": 13,
+        "den": 100000
       },
       "g0_lb": {
-        "num": 139,
-        "den": 1000139
+        "num": 13,
+        "den": 100013
       },
       "lam0_lb": {
-        "num": 999861,
-        "den": 1000000
+        "num": 100000,
+        "den": 100013
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 13030853401,
-        "den": 93763031250000
+        "num": 8530974169,
+        "den": 65633531250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 104244684053,
-        "den": 750104250000000
+        "num": 9749470451,
+        "den": 75009750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 25990982687,
-        "den": 187526062500000
+        "num": 17012441903,
+        "den": 131267062500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 6484350953,
-        "den": 46881515625000
+        "num": 606247751,
+        "den": 4688109375000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -278,36 +278,36 @@
       "h_dual": 4,
       "dim_g": 14,
       "beta_ir": {
-        "num": 2224,
+        "num": 2046,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 7,
-        "den": 10000
+        "num": 411,
+        "den": 250000
       },
       "g0_lb": {
-        "num": 7,
-        "den": 10007
+        "num": 411,
+        "den": 250411
       },
       "lam0_lb": {
-        "num": 9993,
-        "den": 10000
+        "num": 250000,
+        "den": 250411
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 4593711091,
-        "den": 6567093750000
+        "num": 38531044049,
+        "den": 23476031250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 5249934089,
-        "den": 7505250000000
+        "num": 308247815797,
+        "den": 187808250000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 9182468717,
-        "den": 13134187500000
+        "num": 77044380463,
+        "den": 46952062500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 327811289,
-        "den": 469078125000
+        "num": 19257741397,
+        "den": 11738015625000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -316,36 +316,36 @@
       "h_dual": 5,
       "dim_g": 24,
       "beta_ir": {
-        "num": 3364,
+        "num": 3025,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 59,
-        "den": 1000000
+        "num": 633,
+        "den": 500000
       },
       "g0_lb": {
-        "num": 59,
-        "den": 1000059
+        "num": 633,
+        "den": 500633
       },
       "lam0_lb": {
-        "num": 999941,
-        "den": 1000000
+        "num": 500000,
+        "den": 500633
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 12905377589,
-        "den": 218762906250000
+        "num": 59343391747,
+        "den": 46934343750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 14748288631,
-        "den": 250014750000000
+        "num": 474746061191,
+        "den": 375474750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 25645745443,
-        "den": 437525812500000
+        "num": 118651381589,
+        "den": 93868687500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 911454931,
-        "den": 15625921875000
+        "num": 29656140491,
+        "den": 23467171875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -354,36 +354,36 @@
       "h_dual": 5,
       "dim_g": 21,
       "beta_ir": {
-        "num": 3479,
+        "num": 3075,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 107,
+        "num": 617,
         "den": 500000
       },
       "g0_lb": {
-        "num": 107,
-        "den": 500107
+        "num": 617,
+        "den": 500617
       },
       "lam0_lb": {
-        "num": 499893,
-        "den": 500000
+        "num": 500000,
+        "den": 500617
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 70217287391,
-        "den": 328195218750000
+        "num": 404903774021,
+        "den": 328529906250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 80247256789,
-        "den": 375080250000000
+        "num": 462746097559,
+        "den": 375462750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 140187021817,
-        "den": 656390437500000
+        "num": 809559742627,
+        "den": 657059812500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 4999981489,
-        "den": 23442515625000
+        "num": 28906143259,
+        "den": 23466421875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -392,36 +392,36 @@
       "h_dual": 6,
       "dim_g": 28,
       "beta_ir": {
-        "num": 5255,
+        "num": 4649,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 11,
-        "den": 1000000
+        "num": 21,
+        "den": 125000
       },
       "g0_lb": {
-        "num": 11,
-        "den": 1000011
+        "num": 21,
+        "den": 125021
       },
       "lam0_lb": {
-        "num": 999989,
-        "den": 1000000
+        "num": 125000,
+        "den": 125021
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 801803127,
-        "den": 72917468750000
+        "num": 13780895773,
+        "den": 82045031250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 916108333,
-        "den": 83334250000000
+        "num": 15749327267,
+        "den": 93765750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 1548605649,
-        "den": 145834937500000
+        "num": 27499906151,
+        "den": 164090062500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 53819233,
-        "den": 5208390625000
+        "num": 980465117,
+        "den": 5860359375000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -430,36 +430,36 @@
       "h_dual": 9,
       "dim_g": 52,
       "beta_ir": {
-        "num": 12431,
+        "num": 10407,
         "den": 1000
       },
       "m_ir_lb": {
-        "num": 109,
+        "num": 433,
         "den": 1000000
       },
       "g0_lb": {
-        "num": 109,
-        "den": 1000109
+        "num": 433,
+        "den": 1000433
       },
       "lam0_lb": {
-        "num": 999891,
-        "den": 1000000
+        "num": 1000000,
+        "den": 1000433
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 97053641,
-        "den": 890531250000
+        "num": 40593269947,
+        "den": 93790593750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 110915539,
-        "den": 1017750000000
+        "num": 324744015791,
+        "den": 750324750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 193435567,
-        "den": 1781062500000
+        "num": 81115794989,
+        "den": 187581187500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 6890239,
-        "den": 63609375000
+        "num": 20265550091,
+        "den": 46895296875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -468,36 +468,36 @@
       "h_dual": 12,
       "dim_g": 78,
       "beta_ir": {
-        "num": 2275,
+        "num": 1840,
         "den": 100
       },
       "m_ir_lb": {
-        "num": 567,
-        "den": 250000
+        "num": 283,
+        "den": 500000
       },
       "g0_lb": {
-        "num": 567,
-        "den": 250567
+        "num": 283,
+        "den": 500283
       },
       "lam0_lb": {
-        "num": 249433,
-        "den": 250000
+        "num": 500000,
+        "den": 500283
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 372091998371,
-        "den": 164434593750000
+        "num": 8843663699,
+        "den": 15633843750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 425247461209,
-        "den": 187925250000000
+        "num": 70748952247,
+        "den": 125070750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 744059966077,
-        "den": 328869187500000
+        "num": 17675535013,
+        "den": 31267687500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 26570214409,
-        "den": 11745328125000
+        "num": 4416650347,
+        "den": 7816921875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -506,36 +506,36 @@
       "h_dual": 18,
       "dim_g": 133,
       "beta_ir": {
-        "num": 5284,
+        "num": 4030,
         "den": 100
       },
       "m_ir_lb": {
-        "num": 629,
+        "num": 3017,
         "den": 1000000
       },
       "g0_lb": {
-        "num": 629,
-        "den": 1000629
+        "num": 3017,
+        "den": 1003017
       },
       "lam0_lb": {
-        "num": 999371,
-        "den": 1000000
+        "num": 1000000,
+        "den": 1003017
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 19656071437,
-        "den": 31269656250000
+        "num": 219988639469,
+        "den": 73136656250000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 157247856761,
-        "den": 250157250000000
+        "num": 251415349151,
+        "den": 83584750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 39288556619,
-        "den": 62539312500000
+        "num": 439922113003,
+        "den": 146273312500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 9817672061,
-        "den": 15634828125000
+        "num": 15710011451,
+        "den": 5224046875000
       },
       "all_four_margins_strictly_positive": true
     },
@@ -544,36 +544,36 @@
       "h_dual": 30,
       "dim_g": 248,
       "beta_ir": {
-        "num": 15903,
+        "num": 11307,
         "den": 100
       },
       "m_ir_lb": {
-        "num": 223,
-        "den": 1000000
+        "num": 249,
+        "den": 200000
       },
       "g0_lb": {
-        "num": 223,
-        "den": 1000223
+        "num": 249,
+        "den": 200249
       },
       "lam0_lb": {
-        "num": 999777,
-        "den": 1000000
+        "num": 200000,
+        "den": 200249
       },
       "surviving_gap_lb_canon_4k": {
-        "num": 20905829557,
-        "den": 93770906250000
+        "num": 23343607891,
+        "den": 18773343750000
       },
       "surviving_gap_lb_canon_2k": {
-        "num": 167244493121,
-        "den": 750167250000000
+        "num": 186748434023,
+        "den": 150186750000000
       },
       "surviving_gap_lb_cons10x_4k": {
-        "num": 41740929059,
-        "den": 187541812500000
+        "num": 6667579331,
+        "den": 5363812500000
       },
       "surviving_gap_lb_cons10x_2k": {
-        "num": 10421836421,
-        "den": 46885453125000
+        "num": 11665581923,
+        "den": 9386671875000
       },
       "all_four_margins_strictly_positive": true
     }

@@ -119,14 +119,14 @@
 (check-sat)
 (pop 1)
 
-; 8. Bit-Exact 64-bit Concrete Spin(8) Margin Closure (Delta_min = 3/4, c_alpha = 54, C_cons = 1/2000)
+; 8. Bit-Exact 64-bit Concrete Tightest-Group Sp(3) Margin Closure (Delta_min = 3/4, c_alpha = 54, C_cons = 1/2000)
 (push 1)
 (define-fun D () (_ BitVec 64) (_ bv2100000000 64))
 (define-fun Atot () (_ BitVec 64) (_ bv6350400 64))
 (define-fun G0 () (_ BitVec 64) (_ bv23099 64))
 (define-fun Bcons2 () (_ BitVec 64) (_ bv1400 64))
 (assert (or
-  (bvuge (bvmul G0 (_ bv1000011 64)) (bvmul (_ bv11 64) D))
+  (bvuge (bvmul G0 (_ bv1000023 64)) (bvmul (_ bv23 64) D))
   (bvuge (bvmul D Bcons2) (bvmul (bvsub D Atot) G0))
 ))
 (check-sat)
@@ -173,7 +173,7 @@
 (assert (=> (bvugt w (_ bv0 64)) (bvule lamN rN)))
 (assert (=> (= w (_ bv0 64)) (bvule (bvshl lamN (_ bv3 64)) D)))
 (assert (or
-  (bvuge (bvmul (_ bv7 64) (_ bv1002516 64)) (bvmul (_ bv8 64) (_ bv1000000 64)))
+  (bvuge (bvmul (_ bv7 64) (_ bv1004370 64)) (bvmul (_ bv8 64) (_ bv1000000 64)))
   (bvugt lamN rN)
   (bvuge lamN D)
 ))

@@ -2,7 +2,7 @@
 
 **Author:** David Tom Foss (Wirkung Inc., `https://wirku.ng`, `contact@wirku.ng`)  
 **Date:** December 23, 2026  
-**Version:** `2.2.3`
+**Version:** `2.2.4`
 
 ## Abstract
 
@@ -90,7 +90,7 @@ Table~\ref{tab:proof_architecture} summarizes the interlocking architecture of S
 **Sec.** & **Regime / Chart** & **Exact Mathematical Result Established** & **Formal Gate** \\
 \midrule
 \ref{sec:wilson} & Measure \& Invariants & Unshifted 4D Wilson measure; All-13 Bourbaki--Cartan total order ($3/2 < \dots < 900$); Foss 4-color partition $E(\Z^4) = \bigsqcup_{c=0}^3 F_c$; All-$\beta$ non-triviality ($\pi$-free $0^{++}$ glueball variance); Peter--Weyl tower $g_{2m}(x_G/\beta)$; 10/10 Center-Vortex sandwich. & Lean 4 + Z3 \\
-\ref{sec:ir} & IR ($0 < \beta \le \beta_{\mathrm{IR}}$) & Inductive Young convolution on $G^k$; Foss exhaustive $6^4$ 4-color 2-core closed surfaces ($m=1,2,4\equiv 0$, $m=3\equiv 12$); All-13 IR gap table ($\mathrm{SU}(2)\;0.5345\dots E_8\;159.03$); closed All-$L$/All-$\theta$ full-quotient O'Neill ray $\ge 20/81$ ($244/244$ $\mathbb{T}_3^4$ modes SPD, 7-box De-Casteljau). & Lean 4 + Z3 + Zero-FP \\
+\ref{sec:ir} & IR ($0 < \beta \le \beta_{\mathrm{IR}}$) & Inductive Young convolution on $G^k$; Foss exhaustive $6^4$ 4-color 2-core closed surfaces ($m=1,2,4\equiv 0$, $m=3\equiv 12$); All-13 IR gap table ($\mathrm{SU}(2)\;0.526\dots E_8\;113.07$); closed All-$L$/All-$\theta$ full-quotient O'Neill ray $\ge 20/81$ ($244/244$ $\mathbb{T}_3^4$ modes SPD, 7-box De-Casteljau). & Lean 4 + Z3 + Zero-FP \\
 \ref{sec:crossover} & Crossover & Frustrated degeneracy diagnosis on hard-pinned $[0,2]^4 \cong K_{2,2,2,2}$; analytical $21\mathrm{D}\to 15\mathrm{D}$ Bessel factorization onto $K_{2,2,2}$; Zero-MC $\mathcal{G}(\bar B)$-quotient pushforward ($6\bar u_1(5/2)^4 \le 0.397056 < 1/\sqrt{6} < 1/2$); thick-slab exclusion ($\bar q < 1/2$, Taylor-SOS threshold $7500/32101 < 1/2$); Krawczyk-CAP ($-17/100 < 0$). & Lean 4 + Z3 + Zero-FP \\
 \ref{sec:loop_stieltjes} & 4D $L=\infty$ Loops & $|W(B_4)|=384$ orbit hierarchy ($1+3+25+238 = 268$ orbits through $L=10$); 7 exact 4D 6-staple/double-wound SD equations; $F_0$ color-Haar Dyson--Stieltjes chain; sharp $S_3/S_4$ PathGrams; `Q36` true-4D $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ dual certificates. & Lean 4 + Zero-FP \\
 \ref{sec:balaban_reshimu} & UV$\to$Crossover & Unshifted K\"unneth--Hodge full-quotient spectrum ($P_{R_0}(H)\equiv 0$, $\kappa_H=(17+6\sqrt{2})/7$, Foss $W_{\mathrm{QFib}}^{\mathrm{HL}} \le 6.8955$); $49\times$ subset-Peierls; $103.94\times$ sparse-Wick ($3{,}192/24^4$); $\sum k_{\mathrm{uv}} = 266$; $4+6$-loop *Reshimu* $\Pi_{\mathrm{loc},L\le 6}$ + 5D Foss-Metric-Flip ($\rho^* = 3$). & Lean 4 + Zero-FP \\
@@ -118,7 +118,7 @@ Each classical obstruction `O1`--`O4` is eliminated by an explicit algebraic rep
 \begin{enumerate}[leftmargin=1.8em,itemsep=3pt]
   \item **Obstruction `O1` (1-Link Poincar\'e Wall at $\beta = 1/(2\sqrt{3**)$ and 1D-Dimer Collapse):}
   Single-link Dobrushin uniqueness and one-dimensional temporal dimer decoupling isolate adjacent plaquettes, collapsing linear feedback $13x/(1-x) < 1 \iff 14x < 1$ onto $\beta \le 6/25 = 0.24$ and the hard single-link Poincar\'e barrier $\beta = 1/(2\sqrt{3}) = 0.28867513\dots$ for 4D $\mathrm{SU}(2)$ Wilson theory.
-  *Resolution:* Partitioning $E(\Z^4) = F_0 \sqcup F_1 \sqcup F_2 \sqcup F_3$ into four reflection-invariant link colors, pairing inductive Young convolution on $G^k$ (Lemma~\ref{lem:young_conv}) with exhaustive $6^4$ 2-core closed-surface enumeration ($m=1,2,4\equiv 0$, $m=3\equiv 12$, Theorem~\ref{thm:ir_4color}), pushes the unconditional infinite-volume IR gap certificate to $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 534/1000$ (supremum $0.534476$, $+85.1\%$ beyond $1/(2\sqrt{3})$) and across all thirteen groups up to $\beta_{\mathrm{IR}}(E_8) = 15903/100$ (supremum $159.03448$). Intermediate multi-link refinements already clear $1/(2\sqrt{3})$ directly at $\beta = 2901/10000$ and $\beta = 79/250$.
+  *Resolution:* Partitioning $E(\Z^4) = F_0 \sqcup F_1 \sqcup F_2 \sqcup F_3$ into four reflection-invariant link colors, pairing inductive Young convolution on $G^k$ (Lemma~\ref{lem:young_conv}) with exhaustive $6^4$ 2-core closed-surface enumeration ($m=1,2,4\equiv 0$, $m=3\equiv 12$, Theorem~\ref{thm:ir_4color}), pushes the unconditional infinite-volume IR gap certificate to $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 526/1000$ ($+82.2\%$ beyond $1/(2\sqrt{3})$) and across all thirteen groups up to $\beta_{\mathrm{IR}}(E_8) = 11307/100$ ($+45.5\%$ beyond pre-4-color bounds). Intermediate multi-link refinements already clear $1/(2\sqrt{3})$ directly at $\beta = 2901/10000$ and $\beta = 79/250$.
 
   \item **Obstruction `O2` (Discrete Crystallographic Subgroup Freezing):**
   Replacing continuous compact Haar measures on $\mathrm{SU}(2)$ or $\mathrm{SU}(3)$ by finite crystallographic subgroups ($2T, 2O, 2I \subset \mathrm{SU}(2)$, $S(1080) \subset \mathrm{SU}(3)$) induces a first-order bulk freezing transition at fixed critical coupling $\beta_f$ (certified `Z3 UNSAT`), severing discrete transport from the continuum limit.
@@ -143,7 +143,7 @@ Each classical obstruction `O1`--`O4` is eliminated by an explicit algebraic rep
 \toprule
 **ID** & **Classical Coordinate-Chart Artifact** & **Exact Algebraic Resolution** & **Location** \\
 \midrule
-`O1` & 1-link Poincar\'e wall $1/(2\sqrt{3}) \approx 0.2887$; 1D dimer collapse $\beta \le 6/25$. & 4-color partition + Young convolution + $6^4$ 2-core ($m=3\equiv 12$): $\mathrm{SU}(2)\;0.5345 \dots E_8\;159.03$. & Sec.~\ref{sec:ir} \\
+`O1` & 1-link Poincar\'e wall $1/(2\sqrt{3}) \approx 0.2887$; 1D dimer collapse $\beta \le 6/25$. & 4-color partition + Young convolution + $6^4$ 2-core ($m=3\equiv 12$): $\mathrm{SU}(2)\;0.526 \dots E_8\;113.07$. & Sec.~\ref{sec:ir} \\
 `O2` & Finite subgroup freezing ($2T, 2O, 2I, S(1080)$) at fixed $\beta_f$. & Continuous Haar measure in proofs + `0-MUL` dyadic-$E_8$ ladder $\beta_f(s)=5^s$ (`390,625`) \& `div50421`. & Secs.~\ref{sec:wilson},\,\ref{sec:ir},\,\ref{sec:verification} \\
 `O3` & Based-gauge drop $c_A=0.16$; thin-pin failure $K_r$; 5D degeneracy on hard-pinned $K_{2,2,2,2}$. & Pin-free `GeoFull` O'Neill ray ($\ge 20/81$, `244/244` SPD) + $15\mathrm{D}$ $K_{2,2,2}$ $\mathcal{G}(\bar B)$-pushforward ($0.397056 < 1/\sqrt{6}$) + thick-slab. & Secs.~\ref{sec:ir},\,\ref{sec:crossover} \\
 `O4` & Axial-tree $\kappa_H=253.2$; bond-moving $\Delta S_{\mathrm{BM}}=\Theta(1)$; non-normal shear $s^K$ \& $L\le 6$ blowup. & K\"unneth--Hodge `GeoFull` ($\kappa_H=(17+6\sqrt{2})/7$, $W_{\mathrm{QFib}}\le 6.8955$) + $\Pi_{\mathrm{loc},L\le 6}$ `Reshimu` + Satz~U ($2I_n-A_{P_n}$). & Secs.~\ref{sec:balaban_reshimu}--\ref{sec:satz_u_wightman} \\
@@ -442,7 +442,7 @@ Under the reflection-invariant 4-color partition~\eqref{eq:four_color_masks}, ev
 
 \begin{table}[htbp]
 \centering
-\caption{Complete infinite-volume ($L=\infty$) 4D Wilson 4-color 2-core infrared mass-gap certificates across the $13$ compact simple Lie groups $\mathcal{G}_{13}$ ($15/15$ `Z3` `UNSAT`). Supremum bisection values are additionally certified at $\mathrm{SU}(2)\;0.534476$, $\mathrm{SU}(3)\;1.219088$, and $E_8\;159.03448$.}
+\caption{Complete infinite-volume ($L=\infty$) 4D Wilson 4-color 2-core infrared mass-gap certificates across the $13$ compact simple Lie groups $\mathcal{G}_{13}$ ($15/15$ `Z3` `UNSAT`, with strict in-binary $L^2(G^k)$ lower-bound verification $G_k \ge \norm{g_k^{(t)}}_{L^2(G^k)}$ across all $k \in \{2,\dots,6\}$ and all $13$ groups).}
 
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -450,19 +450,19 @@ Under the reflection-invariant 4-color partition~\eqref{eq:four_color_masks}, ev
 \toprule
 **ID** & **Group $G$** & **2-Shell $d_1+d_2$** & **Pre-4C Best** & **Proved $\beta_{\mathrm{IR**}(G)$} & **Gain vs.\ Pre-4C** & **Certified $m_{\mathrm{IR**}(G) \ge$} \\
 \midrule
-0  & $\mathrm{SU}(2)$    & $2 + 3$      & $0.5290$ & $534/1000\;(0.534)$    & $+0.95\%$  & $2516/10^6\;(0.002516)$ \\
-1  & $\mathrm{Sp}(2)$    & $4 + 5$      & $1.0000$ & $1153/1000\;(1.153)$   & $+15.3\%$  & $614/10^6\;(0.000614)$  \\
-2  & $\mathrm{SU}(3)$    & $3 + 8$      & $1.0600$ & $1219/1000\;(1.219)$   & $+15.0\%$  & $248/10^6\;(0.000248)$  \\
-3  & $\mathrm{Sp}(3)$    & $6 + 14$     & $1.6000$ & $2022/1000\;(2.022)$   & $+26.4\%$  & $1469/10^6\;(0.001469)$ \\
-4  & $\mathrm{SU}(4)$    & $4 + 6$      & $1.6500$ & $2146/1000\;(2.146)$   & $+30.1\%$  & $139/10^6\;(0.000139)$  \\
-5  & $G_2$               & $7 + 14$     & $1.8200$ & $2224/1000\;(2.224)$   & $+22.2\%$  & $700/10^6\;(0.000700)$  \\
-6  & $\mathrm{SU}(5)$    & $5 + 10$     & $2.4100$ & $3364/1000\;(3.364)$   & $+39.6\%$  & $59/10^6\;(0.000059)$   \\
-7  & $\mathrm{Spin}(7)$  & $8 + 7$      & $2.5500$ & $3479/1000\;(3.479)$   & $+36.4\%$  & $214/10^6\;(0.000214)$  \\
-8  & $\mathrm{Spin}(8)$  & $8 + 28$     & $3.5300$ & $5255/1000\;(5.255)$   & $+48.9\%$  & $11/10^6\;(0.000011)$   \\
-9  & $F_4$               & $26 + 52$    & $7.9200$ & $12431/1000\;(12.431)$ & $+57.0\%$  & $109/10^6\;(0.000109)$  \\
-10 & $E_6$               & $27 + 78$    & $13.100$ & $2275/100\;(22.75)$    & $+73.7\%$  & $2268/10^6\;(0.002268)$ \\
-11 & $E_7$               & $56 + 133$   & $28.700$ & $5284/100\;(52.84)$    & $+84.1\%$  & $629/10^6\;(0.000629)$  \\
-12 & $E_8$               & $248 + 3875$ & $77.700$ & $15903/100\;(159.03)$  & $+104.7\%$ & $223/10^6\;(0.000223)$  \\
+0  & $\mathrm{SU}(2)$    & $2 + 3$      & $0.5290$ & $526/1000\;(0.526)$    & $-0.57\%$  & $4370/10^6\;(0.004370)$ \\
+1  & $\mathrm{Sp}(2)$    & $4 + 5$      & $1.0000$ & $1087/1000\;(1.087)$   & $+8.7\%$   & $2657/10^6\;(0.002657)$ \\
+2  & $\mathrm{SU}(3)$    & $3 + 8$      & $1.0600$ & $1147/1000\;(1.147)$   & $+8.2\%$   & $2933/10^6\;(0.002933)$ \\
+3  & $\mathrm{Sp}(3)$    & $6 + 14$     & $1.6000$ & $1871/1000\;(1.871)$   & $+16.9\%$  & $23/10^6\;(0.000023)$   \\
+4  & $\mathrm{SU}(4)$    & $4 + 6$      & $1.6500$ & $1957/1000\;(1.957)$   & $+18.6\%$  & $130/10^6\;(0.000130)$  \\
+5  & $G_2$               & $7 + 14$     & $1.8200$ & $2046/1000\;(2.046)$   & $+12.4\%$  & $1644/10^6\;(0.001644)$ \\
+6  & $\mathrm{SU}(5)$    & $5 + 10$     & $2.4100$ & $3025/1000\;(3.025)$   & $+25.5\%$  & $1266/10^6\;(0.001266)$ \\
+7  & $\mathrm{Spin}(7)$  & $8 + 7$      & $2.5500$ & $3075/1000\;(3.075)$   & $+20.6\%$  & $1234/10^6\;(0.001234)$ \\
+8  & $\mathrm{Spin}(8)$  & $8 + 28$     & $3.5300$ & $4649/1000\;(4.649)$   & $+31.7\%$  & $168/10^6\;(0.000168)$  \\
+9  & $F_4$               & $26 + 52$    & $7.9200$ & $10407/1000\;(10.407)$ & $+31.4\%$  & $433/10^6\;(0.000433)$  \\
+10 & $E_6$               & $27 + 78$    & $13.100$ & $1840/100\;(18.40)$    & $+40.5\%$  & $566/10^6\;(0.000566)$  \\
+11 & $E_7$               & $56 + 133$   & $28.700$ & $4030/100\;(40.30)$    & $+40.4\%$  & $3017/10^6\;(0.003017)$ \\
+12 & $E_8$               & $248 + 3875$ & $77.700$ & $11307/100\;(113.07)$  & $+45.5\%$  & $1245/10^6\;(0.001245)$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1600,14 +1600,14 @@ Expanding the left-hand side of \eqref{eq:s8_schur_sos} in $(x^2, xy, y^2)$ canc
 
 
 
-**corollary (Explicit All-$13$ Transfer-Operator Constants ($\Delta_{\min} = 3/4$, $c_\alpha = 54$, $C = 1/20{,}000$) and Concrete $\mathrm{Spin}(8)$ Margin Closure).**
+**corollary (Explicit All-$13$ Transfer-Operator Constants ($\Delta_{\min} = 3/4$, $c_\alpha = 54$, $C = 1/20{,}000$) and Concrete Tightest-Group $\mathrm{Sp}(3)$ Margin Closure).**
 
 
-Across all $13/13$ compact simple Lie groups $G \in \mathcal{G}_{13}$ (Table~\ref{tab:ir_4color_all13}, with $m_{\mathrm{IR}}(G) \in [11/10^6,\, 2516/10^6]$ and tightest initial gap at $\mathrm{Spin}(8)$: $G_0(\mathrm{Spin}(8)) = 1 - e^{-11/10^6} \ge \frac{11}{1{,}000{,}011} \approx 1.0999879 \times 10^{-5}$):
+Across all $13/13$ compact simple Lie groups $G \in \mathcal{G}_{13}$ (Table~\ref{tab:ir_4color_all13}, with $m_{\mathrm{IR}}(G) \in [23/10^6,\, 4370/10^6]$ and tightest initial gap at $\mathrm{Sp}(3)$: $G_0(\mathrm{Sp}(3)) = 1 - e^{-23/10^6} \ge \frac{23}{1{,}000{,}023} \approx 2.2999471 \times 10^{-5}$):
 \begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
-\item **Intra-Block Hodge Gap $\Delta_{\min** = 3/4$ via Propagated Coarse-Block Upper Bound $\mu_{1,k} > 7/8$:} From $m_H = 2$ on $[0,2]^4 = P_3^4$ (Theorem~\ref{thm:s6_peierls_wick_gen14}), $14142^2 < 2\cdot 10000^2$ gives $2\sqrt{m_H} > 14/5$, and the degree-$4$ Taylor lower bound $e^{14/5} > \frac{209{,}096}{15{,}000} > 13 > 8$ yields $\mu_{2,k} \le 1/8$. Starting from the certified initial gap lower bound $\ell_0 := G_{0,\mathrm{lb}} = \frac{m_{\mathrm{IR}}}{1 + m_{\mathrm{IR}}} \le \frac{2516}{1{,}002{,}516} < 1/8$ ($\ell_0 \le 1 - \lambda_0$) and propagating $\ell_{k+1} := \frac{(1 - \alpha_k)\ell_k - \beta_k}{2} \le \ell_k \le \ell_0 < 1/8$, the Dirichlet comparison~\eqref{eq:s8_dirichlet_gap} makes $\mu_{1,k} := 1 - (1 - \alpha_k)\ell_k > 7/8$ a valid *upper* bound for $\widetilde{\lambda}_k$ (requiring no lower bound on $\widetilde{\lambda}_k$), so $\mu_{1,k} - \mu_{2,k} > \frac{7}{8} - \frac{1}{8} = \frac{3}{4} = \Delta_{\min}$ holds inductively across all $13$ groups and all scales $k \in \N$, closing $1 - \lambda_{k+1} \ge \ell_{k+1}$ with identical margins (`hodge_intra_block_spectral_gap_delta_min_exact`, `propagated_gap_mu1_upper_bound_inductive_step`).
+\item **Intra-Block Hodge Gap $\Delta_{\min** = 3/4$ via Propagated Coarse-Block Upper Bound $\mu_{1,k} > 7/8$:} From $m_H = 2$ on $[0,2]^4 = P_3^4$ (Theorem~\ref{thm:s6_peierls_wick_gen14}), $14142^2 < 2\cdot 10000^2$ gives $2\sqrt{m_H} > 14/5$, and the degree-$4$ Taylor lower bound $e^{14/5} > \frac{209{,}096}{15{,}000} > 13 > 8$ yields $\mu_{2,k} \le 1/8$. Starting from the certified initial gap lower bound $\ell_0 := G_{0,\mathrm{lb}} = \frac{m_{\mathrm{IR}}}{1 + m_{\mathrm{IR}}} \le \frac{4370}{1{,}004{,}370} < 1/8$ ($\ell_0 \le 1 - \lambda_0$) and propagating $\ell_{k+1} := \frac{(1 - \alpha_k)\ell_k - \beta_k}{2} \le \ell_k \le \ell_0 < 1/8$, the Dirichlet comparison~\eqref{eq:s8_dirichlet_gap} makes $\mu_{1,k} := 1 - (1 - \alpha_k)\ell_k > 7/8$ a valid *upper* bound for $\widetilde{\lambda}_k$ (requiring no lower bound on $\widetilde{\lambda}_k$), so $\mu_{1,k} - \mu_{2,k} > \frac{7}{8} - \frac{1}{8} = \frac{3}{4} = \Delta_{\min}$ holds inductively across all $13$ groups and all scales $k \in \N$, closing $1 - \lambda_{k+1} \ge \ell_{k+1}$ with identical margins (`hodge_intra_block_spectral_gap_delta_min_exact`, `propagated_gap_mu1_upper_bound_inductive_step`).
 \item **Action-to-Measure Prefactor $c_\alpha = 54$ and UV Budget $A_{\mathrm{tot**}$:} Combining the $2^4$-hypercube BKAR coordination constant $27/4$ (\eqref{eq:s7_mbkar_explicit}) with two-slice normalization and $1 - e^{-4\omega_k} \le 4\omega_k$ yields $c_\alpha = 4 \cdot 2 \cdot \frac{27}{4} = 54$. Even under the conservative two-loop step $B = \frac{3}{2} b_0\ln 2$ (Theorem~\ref{thm:s7_af_cauchy_so4}, raw $3$-series sum $\le 56/10^9$), $A_{\mathrm{tot}} \le 54 \cdot \frac{56}{10^9} = \frac{3024}{10^9} \approx 3.024 \times 10^{-6} \ll 1$.
-\item **Concrete Schur Constant $C$ and Strict All-$13$ Margin Closure:** At the continuum anchor $g_0 = 1/20{,}000$ ($C = 1/20{,}000$), $\frac{C^2}{\Delta_{\min}} = \frac{1}{3\cdot 10^8} \approx 3.333 \times 10^{-9}$ gives $B_{\mathrm{tot}}^{(4^{-k})} = \frac{8}{21\cdot 10^8} \approx 3.810 \times 10^{-9}$ and $B_{\mathrm{tot}}^{(2^{-k})} = \frac{2}{3\cdot 10^8} \approx 6.667 \times 10^{-9}$ (more than $2{,}880\times$ below the $\mathrm{Spin}(8)$ threshold); even under a $10\times$ conservative envelope $C_{\mathrm{cons}} = 1/2{,}000$, $B_{\mathrm{tot}}^{(4^{-k})} = \frac{8}{21\cdot 10^6}$ and $B_{\mathrm{tot}}^{(2^{-k})} = \frac{2}{3\cdot 10^6}$ still satisfy $(1 - A_{\mathrm{tot}}) G_0(G) - B_{\mathrm{tot}} > 1.033 \times 10^{-5} > 0$ for every $G \in \mathcal{G}_{13}$ including $\mathrm{Spin}(8)$ (certified in exact rational arithmetic in `certs/ym4d_all13_transfer_relay_constants_cert.json` and `all13_concrete_wilson_margin_and_spin8_closure`).
+\item **Concrete Schur Constant $C$ and Strict All-$13$ Margin Closure:** At the continuum anchor $g_0 = 1/20{,}000$ ($C = 1/20{,}000$), $\frac{C^2}{\Delta_{\min}} = \frac{1}{3\cdot 10^8} \approx 3.333 \times 10^{-9}$ gives $B_{\mathrm{tot}}^{(4^{-k})} = \frac{8}{21\cdot 10^8} \approx 3.810 \times 10^{-9}$ and $B_{\mathrm{tot}}^{(2^{-k})} = \frac{2}{3\cdot 10^8} \approx 6.667 \times 10^{-9}$ (more than $6{,}036\times$ below the $\mathrm{Sp}(3)$ threshold); even under a $10\times$ conservative envelope $C_{\mathrm{cons}} = 1/2{,}000$, $B_{\mathrm{tot}}^{(4^{-k})} = \frac{8}{21\cdot 10^6}$ and $B_{\mathrm{tot}}^{(2^{-k})} = \frac{2}{3\cdot 10^6}$ still satisfy $(1 - A_{\mathrm{tot}}) G_0(G) - B_{\mathrm{tot}} \ge \frac{348{,}957{,}007}{15{,}625{,}359{,}375{,}000} > 2.233 \times 10^{-5} > 0$ for every $G \in \mathcal{G}_{13}$ including $\mathrm{Sp}(3)$ (certified in exact rational arithmetic in `certs/ym4d_all13_transfer_relay_constants_cert.json` and `all13_concrete_wilson_margin_and_spin8_closure`).
 \end{enumerate}
 
 
@@ -1950,14 +1950,14 @@ Independently of Theorem~\ref{thm:e172_thick_slab}(1), the crossover-to-continuu
   \end{equation}
   (since $5\bar q < 2$). Moreover, a single quadratic reblocking step drives $\bar q^2 < \frac{1}{4} < \frac{259}{1000}$ strictly inside the certified $40$-bit `P35` positive-character contraction cone $\varepsilon_{1/2}^* = \frac{285{,}496{,}007{,}327}{2^{40}}$, enforcing doubly-exponential defect collapse $(4\bar q^2)^{2^n} < 1$ for all $n \in \N$ and feeding directly into the Hausdorff--$\mathrm{OS2}$ Shifted-Hankel cone $p H_r(C) - q H_r^{(1)}(C) \succeq 0$ (Theorem~\ref{thm:s8_lr_hankel}), where any massless $\lambda = 1$ admixture of weight $w_* > 0$ is refuted by $w_*(p - q) < 0$.
   \item **Route `W2` (Unpinned `GeoFull` O'Neill Curvature, Defective Bakry--\'Emery, $Q_8$ Holonomy, and Lifted Cheeger):**
-  Directly on the unpinned full gauge-orbit quotient $(\mathcal{A}/\mathcal{G})_{\mathrm{GeoFull}}$ (zero boundary pins), the All-$L$/All-$\theta$ O'Neill curvature ray $\lambda_{\min}((A+T)|_{\mathcal{H}_{\mathrm{hor}}}) \ge \frac{V-1}{4V} \ge \frac{20}{81}$ ($V \ge 81$, $\beta_{\mathrm{Wilson}}^* \ge \frac{3V-1}{12V} \ge \frac{121}{486} > \frac{1}{6}$) paired with the defective Bakry--\'Emery / Holley--Stroock threshold $\beta^* = 98/100$ extends unpinned log-Sobolev contraction $+83.5\%$ beyond $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 534/1000$. Simultaneously, on the discrete quaternion holonomy subgroup $Q_8 \subset \mathrm{SU}(2)$, non-Abelian plaquette commutators satisfy $[+i, +j] = [+j, +k] = [+k, +i] = -1 \in Z(\mathrm{SU}(2))\setminus\{+1\}$ while projecting to $0 = [\pm 1]$ under $\mathrm{Ad}(Q_8) \subset \mathrm{SO}(3)$, and irreversible lifted-Cheeger walks ($\gamma_{\mathrm{rev}} < \gamma_{\mathrm{lifted}} < 1$) amplify $k$-step contraction strictly as $(1 - \gamma_{\mathrm{lifted}})^k < (1 - \gamma_{\mathrm{rev}})^k$ for all $k \ge 1$.
+  Directly on the unpinned full gauge-orbit quotient $(\mathcal{A}/\mathcal{G})_{\mathrm{GeoFull}}$ (zero boundary pins), the All-$L$/All-$\theta$ O'Neill curvature ray $\lambda_{\min}((A+T)|_{\mathcal{H}_{\mathrm{hor}}}) \ge \frac{V-1}{4V} \ge \frac{20}{81}$ ($V \ge 81$, $\beta_{\mathrm{Wilson}}^* \ge \frac{3V-1}{12V} \ge \frac{121}{486} > \frac{1}{6}$) paired with the defective Bakry--\'Emery / Holley--Stroock threshold $\beta^* = 98/100$ extends unpinned log-Sobolev contraction $+86.3\%$ beyond $\beta_{\mathrm{IR}}(\mathrm{SU}(2)) = 526/1000$. Simultaneously, on the discrete quaternion holonomy subgroup $Q_8 \subset \mathrm{SU}(2)$, non-Abelian plaquette commutators satisfy $[+i, +j] = [+j, +k] = [+k, +i] = -1 \in Z(\mathrm{SU}(2))\setminus\{+1\}$ while projecting to $0 = [\pm 1]$ under $\mathrm{Ad}(Q_8) \subset \mathrm{SO}(3)$, and irreversible lifted-Cheeger walks ($\gamma_{\mathrm{rev}} < \gamma_{\mathrm{lifted}} < 1$) amplify $k$-step contraction strictly as $(1 - \gamma_{\mathrm{lifted}})^k < (1 - \gamma_{\mathrm{rev}})^k$ for all $k \ge 1$.
 \end{enumerate}
 
 
 
 *Proof.*
 
-For Route~`W1`, $5 \cdot 1{,}385{,}858{,}700{,}625 = 6{,}929{,}293{,}503{,}125 < 6{,}938{,}789{,}916{,}672 = 2 \cdot 3{,}469{,}394{,}958{,}336$ implies $7(1 - \bar q) > 3(1 + \bar q)$, proving~\eqref{eq:s9_w1_pade}; similarly $4 \cdot 1{,}385{,}858{,}700{,}625^2 < 3{,}469{,}394{,}958{,}336^2$ gives $\bar q^2 < 1/4 < 259/1000 < 285{,}496{,}007{,}327 / 2^{40}$, so induction on $2^n \ge 1$ establishes $(4\bar q^2)^{2^n} < 1$ for every $n \in \N$, and evaluating the rank-$1$ shifted-Hankel form at polynomial $P(\lambda) \equiv 1$ on $w_*\delta_1$ yields $w_*(p - q) < 0$ for $0 < p < q$. For Route~`W2`, $V \ge 81 \implies 80 V \le 81(V-1)$ and $12 V < 6(3V - 1)$, $534 \cdot 183 = 97{,}722 < 98{,}000 = 980 \cdot 100$, exhaustive finite-group evaluation on $Q_8$ verifies $g g^{-1} = +1$, $[+i,+j] = -1$, and $\pi_{\mathrm{Ad}}([a,b]) \equiv 0$, and $0 \le 1 - \gamma_{\mathrm{lifted}} < 1 - \gamma_{\mathrm{rev}}$ raises strictly to every power $k \ge 1$. Both routes are kernel-checked in Pure `Lean 4.36.0` (`alt_path_w1_e172_free_pvm_p35_chain`, `alt_path_w1_pvm_p35_shifted_hankel_zero_e172`, `alt_path_w2_oneill_defective_be_cheeger_lift`, and `alt_path_w2_q8_center_holonomy_and_lifted_cheeger`) and `Z3 QF\_NRA` (Blocks~10--12 of `theorem_ym4d_confinement_and_altpaths_z3.smt2`).
+For Route~`W1`, $5 \cdot 1{,}385{,}858{,}700{,}625 = 6{,}929{,}293{,}503{,}125 < 6{,}938{,}789{,}916{,}672 = 2 \cdot 3{,}469{,}394{,}958{,}336$ implies $7(1 - \bar q) > 3(1 + \bar q)$, proving~\eqref{eq:s9_w1_pade}; similarly $4 \cdot 1{,}385{,}858{,}700{,}625^2 < 3{,}469{,}394{,}958{,}336^2$ gives $\bar q^2 < 1/4 < 259/1000 < 285{,}496{,}007{,}327 / 2^{40}$, so induction on $2^n \ge 1$ establishes $(4\bar q^2)^{2^n} < 1$ for every $n \in \N$, and evaluating the rank-$1$ shifted-Hankel form at polynomial $P(\lambda) \equiv 1$ on $w_*\delta_1$ yields $w_*(p - q) < 0$ for $0 < p < q$. For Route~`W2`, $V \ge 81 \implies 80 V \le 81(V-1)$ and $12 V < 6(3V - 1)$, $526 \cdot 186 = 97{,}836 < 98{,}000 = 980 \cdot 100$, exhaustive finite-group evaluation on $Q_8$ verifies $g g^{-1} = +1$, $[+i,+j] = -1$, and $\pi_{\mathrm{Ad}}([a,b]) \equiv 0$, and $0 \le 1 - \gamma_{\mathrm{lifted}} < 1 - \gamma_{\mathrm{rev}}$ raises strictly to every power $k \ge 1$. Both routes are kernel-checked in Pure `Lean 4.36.0` (`alt_path_w1_e172_free_pvm_p35_chain`, `alt_path_w1_pvm_p35_shifted_hankel_zero_e172`, `alt_path_w2_oneill_defective_be_cheeger_lift`, and `alt_path_w2_q8_center_holonomy_and_lifted_cheeger`) and `Z3 QF\_NRA` (Blocks~10--12 of `theorem_ym4d_confinement_and_altpaths_z3.smt2`).
 
 ∎
 

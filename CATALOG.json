@@ -3,7 +3,7 @@
   "version": "2.2.3",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 45,
-  "merkle_root": "60f030d7e03f2deec3aa8b7acd41ddcb52ba3215330fc2ea8da81afbcbd65c28",
+  "merkle_root": "fa88d802ad6f2aedcc3860b3eda1242123984f794e2aaa84ca3f296a61f950dd",
   "files": [
     {
       "path": ".gitignore",
@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2592,
-      "sha256": "bf2ee2149500c7ccf34715f9368765543c790948bf179bc598bca60afddd7c78"
+      "bytes": 2663,
+      "sha256": "685bcb6abf4f1880dae6b0d912b554a885d53dbea352fd87acb63c5201889d4b"
     },
     {
       "path": "CITATION.cff",
       "bytes": 933,
-      "sha256": "177f6d958e278025458f4cefab404dbbd2ac9d2bd076ac206d98b6ef1bb04fd2"
+      "sha256": "f4c9f09bcc4b80ef519266d7b8ac0fa74543204762e5b3205151bddb9db97ac7"
     },
     {
       "path": "LICENSE",
@@ -27,13 +27,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 11897,
-      "sha256": "1e7e0cbbdafce686cac9d982c5b6d199058d5c6c528f46683086583b759609bf"
+      "bytes": 12967,
+      "sha256": "76d85b751f7010cbc289c5ac03e2ac8b1302dcc6ef029fec53eedb558108a050"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
-      "bytes": 17658,
-      "sha256": "2e8fc4d28060f2baf480f1bb8ec40c0cce510a23927594a003ec8664c866e101"
+      "bytes": 17872,
+      "sha256": "64e8568c0884cd95183c42733071f20b47d4ce5dbc31282b0f04efa1bd9bd5c4"
     },
     {
       "path": "certs/theorem_all_compact_simple_g_and_center_quotient_lift_dossier.json",
@@ -62,23 +62,23 @@
     },
     {
       "path": "certs/ym4d_all13_transfer_relay_constants_cert.json",
-      "bytes": 12447,
-      "sha256": "abef0e8de8f044485a436f310d670b65dd84bbc44c31c3c26cfc90f5ffa031a4"
+      "bytes": 12500,
+      "sha256": "bedd8f829a7e9a0fc04df85c2c29e521db9b455665fdaa8313f8d48ad4f769ce"
     },
     {
       "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
-      "bytes": 244113,
-      "sha256": "aefe43d81dbae476da506169675fb597c411a9952f3588a5d9ad2d5fc11445f2"
+      "bytes": 244181,
+      "sha256": "7baabb5c92c463baaa0e0bbe48f3f7f9f5fe2d5965fda63f0b64b62c7d86f019"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
-      "bytes": 1275204,
-      "sha256": "35e1cffcf17734bd35e9995c22eec04efd721de1522cd9788f5019e2f330b8b3"
+      "bytes": 1275403,
+      "sha256": "220d23836303debacec03b92abd31455b9605d6863a5d5fa09138694d9f806f2"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
-      "bytes": 258205,
-      "sha256": "e5615cca37fae35af08627d7121cdb390d4f40467af05402643860d8c2d4de16"
+      "bytes": 258273,
+      "sha256": "5cd581dcf7168a4e1fb14d3d4b93ed1c0a13bbff989578da458b6d7e8dab19da"
     },
     {
       "path": "proofs/QrsiFr05TheoremUCore.lean",
@@ -103,17 +103,17 @@
     {
       "path": "proofs/Ym4dConfinementAndAltPathsCore.lean",
       "bytes": 44676,
-      "sha256": "2ec6b6efc032b8dd343dd7402326ce4480a820b3f3ed987773abb979f3f5790c"
+      "sha256": "ddb16bca33a67a6cd907f46940343d4708287b839e8a8037448a898682fc99fe"
     },
     {
       "path": "proofs/Ym4dConfinementAreaLawAndAltPathsCore.lean",
       "bytes": 30730,
-      "sha256": "2b9caa5c040ec3852c6165436faaa42b623da11d9bacdb1155fe8c3193d3151d"
+      "sha256": "926a95a0692cde01638d4074a7978be396ff8eb18d8d1cf40457fbda679818ba"
     },
     {
       "path": "proofs/Ym4dTransferOperatorRelayCore.lean",
-      "bytes": 107521,
-      "sha256": "d2989785197d6104edf5079ec1bad82f7989ca653f88fbae0ff3ce8be5cc3c82"
+      "bytes": 107606,
+      "sha256": "6d595cc536c431374ffa36e9ee95f7fa95060538d32486c08083713c7eabf7a4"
     },
     {
       "path": "proofs/Ym4dTrue4dWilsonCore.lean",
@@ -157,8 +157,8 @@
     },
     {
       "path": "smt2/theorem_4color_2core_surface_all13_z3.smt2",
-      "bytes": 107890,
-      "sha256": "e6994cd8c4688dbe82ffbd57f0d1662b2a95898eb7ae8b2df0cbba05546e77cd"
+      "bytes": 108104,
+      "sha256": "0c2ad003225c721cf6245f27f69d52e2831b7b96c2754bc7c0457c3e487bcff3"
     },
     {
       "path": "smt2/theorem_4color_fp_clique_and_vortex_all13_z3.smt2",
@@ -167,8 +167,8 @@
     },
     {
       "path": "smt2/theorem_all13_unified_multiscale_ym4d_master_z3.smt2",
-      "bytes": 9992,
-      "sha256": "b544ce3a973d8f320c93a1468af3ce8773924f00f0705c133c2aed085967f5ec"
+      "bytes": 9941,
+      "sha256": "e36b477a88b79ab726cb72e507166ed2061a86548d497d4c9988f3e3a714dbce"
     },
     {
       "path": "smt2/theorem_all_compact_simple_g_and_center_quotient_lift_z3.smt2",
@@ -198,17 +198,17 @@
     {
       "path": "smt2/theorem_ym4d_confinement_and_altpaths_z3.smt2",
       "bytes": 7118,
-      "sha256": "fb7148126678d208839e7bb60e4f9cf4be816359950ff49059cbf217afde887a"
+      "sha256": "243f8576856f6305cd99b36bbbc0cb595846a8217104d88561262b4bc7238b98"
     },
     {
       "path": "smt2/theorem_ym4d_transfer_operator_relay_bwz.smt2",
-      "bytes": 6894,
-      "sha256": "fc81e906dd9d62876fc0aa80695ea181422429e8030de94c326f67d16f96bf07"
+      "bytes": 6907,
+      "sha256": "5082954699930e7798035bc0eb9359b0a175666bfe249a080e686ff4d1963cbc"
     },
     {
       "path": "smt2/theorem_ym4d_transfer_operator_relay_z3.smt2",
-      "bytes": 12244,
-      "sha256": "3a122409f45eeae5e2ca9aed7de2cb289728f99ec52f231a76b43bb98b9b6bf8"
+      "bytes": 12255,
+      "sha256": "600d13fddac640be302de15fff0860da38cf6f084450eaf78c3f66658dc27c5f"
     },
     {
       "path": "smt2/ym24_theorems.smt2",

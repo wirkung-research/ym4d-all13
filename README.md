@@ -10,8 +10,9 @@ license_link: LICENSE
 
 **Publisher / Rights Holder:** Wirkung Inc. (`https://wirku.ng`)  
 **Author:** David Tom Foss (Wirkung Inc., `contact@wirku.ng`)  
-**Version:** `2.2.3` (23 December 2026)  
-**DOI:** [`10.5281/zenodo.25548740`](https://doi.org/10.5281/zenodo.25548740) (Concept DOI: [`10.5281/zenodo.25492461`](https://doi.org/10.5281/zenodo.25492461))  
+**Version:** `2.2.4` (23 December 2026)  
+**DOI:** [`10.5281/zenodo.25549661`](https://doi.org/10.5281/zenodo.25549661) (Concept DOI: [`10.5281/zenodo.25492461`](https://doi.org/10.5281/zenodo.25492461))  
+**Update (23 December 2026 — v2.2.4):** Corrected a factor-$2$ heat-kernel time argument (`t - s_y` instead of `2t - 2s_y`) in the Gross–Young branch (`k = 3..6`) of the 4-color 2-core infrared generator, added an explicit in-binary $L^2(G^k)$ lower-bound self-audit ($G_k \ge \|g_k^{(t)}\|_{L^2(G^k)}$ across all $k \in \{2,\dots,6\}$ and all $13/13$ groups), and re-certified the entire 13-group infrared dossier ([`certs/theorem_4color_2core_surface_all13_dossier.json`](certs/theorem_4color_2core_surface_all13_dossier.json)), standalone `Z3` fixed-point suite ([`smt2/theorem_4color_2core_surface_all13_z3.smt2`](smt2/theorem_4color_2core_surface_all13_z3.smt2)), and all `52/52` rational transfer-relay margins ([`certs/ym4d_all13_transfer_relay_constants_cert.json`](certs/ym4d_all13_transfer_relay_constants_cert.json)) in zero-float `DyadicBall<8,384>` arithmetic (`SU(2) 526/1000 .. E_8 11307/100`; tightest IR gap strengthens $2.09\times$ from `11/10^6` to `Sp(3) 23/10^6`, giving conservative margin `348,957,007 / 15,625,359,375,000 > 2.233e-5 > 0`).  
 **Update (23 December 2026 — v2.2.3):** Formalized volume-uniform $L^3$ cell-wise Dirichlet-form and block-variance summation (`volume_uniform_cell_dirichlet_summation`, zero $L^3$ volume growth in the local comparison ratio $r_{\mathrm{lo}}^{\mathrm{loc}}/r_{\mathrm{hi}}^{\mathrm{loc}}$) and the complete $L^3$-free full-spectrum dichotomy on $L_0^2 = \mathrm{Ran}(P_N) \oplus \mathrm{Ran}(Q_N)$ (`multiscale_orthogonal_projection_energy_split`, `full_spectrum_volume_uniform_dichotomy_closure`, `volume_uniform_all13_full_spectrum_master`: $w = \|P_N\psi\|^2 > 0$ closed via pushforward correlator decay $w^2 \Lambda_N^n \le C_F r^n$ and $w = 0$ closed via multiscale telescoping $I = P_N + \sum_{m=0}^{N-1}(P_{m+1}-P_m)$ plus intra-block Hodge damping $\mu_2 \le 1/8 < 7/8 < r$, yielding $\Lambda_N \le r < 1$ across every normalized eigenstate $\psi \in L_0^2$; `200/200` Pure `Lean 4.36.0` theorems across `8` modules with `0` warnings, `156/156` `UNSAT` + `44/44` non-vacuity `SAT` checks).  
 **Update (23 December 2026 — v2.2.2):** Refined Corollary 8.4(1) to propagate the certified gap lower bound $\ell_0 = G_{0,\mathrm{lb}} < 1/8$ via $\ell_{k+1} = ((1-\alpha_k)\ell_k - \beta_k)/2$, making $\mu_{1,k} = 1 - (1-\alpha_k)\ell_k > 7/8$ a direct upper bound on $\tilde\lambda_k$ (requiring zero lower bound on $\tilde\lambda_k$ while preserving $\Delta_{\min} = 3/4$ and all `52/52` exact rational margins identically; formalized in `propagated_gap_mu1_upper_bound_inductive_step`, `196/196` Pure `Lean 4.36.0` theorems across `8` modules, `151/151` `UNSAT` + `39/39` non-vacuity `SAT` checks).  
 **Update (23 December 2026 — v2.2.1):** Added the concrete zero-float rational All-13 transfer-relay constants certificate ([`certs/ym4d_all13_transfer_relay_constants_cert.json`](certs/ym4d_all13_transfer_relay_constants_cert.json)) and parameter-free Lean/SMT2 closure (Corollary 8.4: $\Delta_{\min} = 3/4$, $c_\alpha = 54$, $A_{\mathrm{tot}} = 3024/10^9$, canonical $C = 1/20{,}000$ and $10\times$ conservative $C_{\mathrm{cons}} = 1/2{,}000$, closing $(1 - A_{\mathrm{tot}})G_0(G) - B_{\mathrm{tot}} > 0$ across all $13/13$ groups including $\mathrm{Spin}(8)$ with $m_0 = 11/10^6$).  
@@ -84,8 +85,8 @@ pdflatex -interaction=nonstopmode paper/Wirkung_4D_Yang_Mills_Existence_And_Mass
   howpublished = {Wirkung Inc.},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.25548740},
-  url          = {https://doi.org/10.5281/zenodo.25548740}
+  doi          = {10.5281/zenodo.25549661},
+  url          = {https://doi.org/10.5281/zenodo.25549661}
 }
 ```
 

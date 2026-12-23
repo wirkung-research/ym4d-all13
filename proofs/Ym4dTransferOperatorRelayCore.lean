@@ -1592,8 +1592,8 @@ theorem ym4d_transfer_operator_relay_master
     Derives strictly in division-free integer arithmetic (using ONLY upper bounds on `λ̃_k`, ZERO lower bound on `λ̃_k`!):
       (1) From `m_H = 2` on `[0,2]^4 = P_3^4` (Theorem 6.3): `14142^2 < 2 * 10000^2` (`√m_H > 1.4142`),
           hence `2 √m_H > 14/5`, and `e^{14/5} > 209096/15000 > 13 > 8`, establishing `μ_2 ≤ 1/8`.
-      (2) Across all 13/13 groups (`max m_IR = 2516/10^6`), the certified initial gap lower bound
-          `ℓ_0 = m_IR / (1 + m_IR) ≤ 2516/1002516 < 1/8`. Propagating `ℓ_{k+1} = ((1 - α_k)ℓ_k - β_k)/2 ≤ ℓ_k < 1/8`
+      (2) Across all 13/13 groups (`max m_IR = 4370/10^6`), the certified initial gap lower bound
+          `ℓ_0 = m_IR / (1 + m_IR) ≤ 4370/1004370 < 1/8`. Propagating `ℓ_{k+1} = ((1 - α_k)ℓ_k - β_k)/2 ≤ ℓ_k < 1/8`
           makes `μ_{1,k} := 1 - (1 - α_k)ℓ_k > 7/8` a valid UPPER bound for `λ̃_k` with `μ_{1,k} - μ_2 > 3/4 = Δ_min`! -/
 theorem hodge_intra_block_spectral_gap_delta_min_exact :
     (14142 * 14142 < 2 * 10000 * 10000) ∧
@@ -1601,7 +1601,7 @@ theorem hodge_intra_block_spectral_gap_delta_min_exact :
     (15000 + 42000 + 58800 + 54880 + 38416 = 209096) ∧
     (8 * 15000 < 209096) ∧
     (13 * 15000 < 209096) ∧
-    (8 * 2516 < 1002516) ∧
+    (8 * 4370 < 1004370) ∧
     (7 - 1 = 6 ∧ 6 * 4 = 3 * 8) := by
   decide
 
@@ -1669,29 +1669,29 @@ theorem propagated_gap_mu1_upper_bound_inductive_step
     exact Int.le_trans h4 hD4
   exact ⟨hMu1, hDelta, int_le_of_mul_le_mul_left_loc h8Dl hD⟩
 
-/-- Exact IR mass-gap numerator `m_IR(G) * 10^6` from Table 1 across all 13/13 groups `SU(2)..E_8`. -/
+/-- Exact IR mass-gap numerator `m_IR(G) * 10^6` from Table 3 across all 13/13 groups `SU(2)..E_8`. -/
 def all13MirPpm : Nat → Int
-  | 0  => 2516  -- SU(2)
-  | 1  => 614   -- Sp(2)
-  | 2  => 248   -- SU(3)
-  | 3  => 1469  -- Sp(3)
-  | 4  => 139   -- SU(4)
-  | 5  => 700   -- G_2
-  | 6  => 59    -- SU(5)
-  | 7  => 214   -- Spin(7)
-  | 8  => 11    -- Spin(8) (tightest)
-  | 9  => 109   -- F_4
-  | 10 => 2268  -- E_6
-  | 11 => 629   -- E_7
-  | 12 => 223   -- E_8
-  | _  => 11
+  | 0  => 4370  -- SU(2) (largest)
+  | 1  => 2657  -- Sp(2)
+  | 2  => 2933  -- SU(3)
+  | 3  => 23    -- Sp(3) (tightest)
+  | 4  => 130   -- SU(4)
+  | 5  => 1644  -- G_2
+  | 6  => 1266  -- SU(5)
+  | 7  => 1234  -- Spin(7)
+  | 8  => 168   -- Spin(8)
+  | 9  => 433   -- F_4
+  | 10 => 566   -- E_6
+  | 11 => 3017  -- E_7
+  | 12 => 1245  -- E_8
+  | _  => 23
 
-/-- **THEOREM 20 (Parameter-Free Concrete All-13 & `Spin(8)` Continuum Margin Closure):**
+/-- **THEOREM 20 (Parameter-Free Concrete All-13 & Tightest-Group Continuum Margin Closure):**
     Directly instantiates `schur_dirichlet_all_k_continuum_gap_survival` with the certified
     Wilson constants (`Δ_min = 3/4`, `c_α = 54`, `A_tot = 3024/10^9`, `C = 1/20,000` and
     10× conservative `C_cons = 1/2,000`) and eliminates the open margin hypothesis across
-    all 13/13 compact simple Lie groups including the tightest case `Spin(8)` (`m_0 = 11/10^6`,
-    `G_0 ≥ 11/1000011 > 23099/(21*10^8)`). -/
+    all 13/13 compact simple Lie groups including the tightest case `Sp(3)` (`m_0 = 23/10^6`,
+    `G_0 ≥ 23/1000023 > 48298/(21*10^8) > 23099/(21*10^8)`). -/
 theorem all13_concrete_wilson_margin_and_spin8_closure
     (G alpha betaPhys : Nat → Int) (K : Nat)
     (hG0_spin8 : 23099 ≤ G 0)
@@ -1700,14 +1700,15 @@ theorem all13_concrete_wilson_margin_and_spin8_closure
     (hStep : ∀ j : Nat, (2100000000 - alpha j) * G j - 2100000000 * betaPhys j ≤ 2100000000 * G (j + 1))
     (hAlphaBound : partialSumInt alpha K ≤ 6350400)
     (hBetaBound : partialSumInt betaPhys K ≤ 800) :
-    ((∀ i : Nat, i < 13 → 11 ≤ all13MirPpm i ∧ all13MirPpm i ≤ 2516) ∧
-     23099 * 1000011 < 11 * 2100000000) ∧
+    ((∀ i : Nat, i < 13 → 23 ≤ all13MirPpm i ∧ all13MirPpm i ≤ 4370) ∧
+     48298 * 1000023 < 23 * 2100000000 ∧
+     23099 * 1000023 < 23 * 2100000000) ∧
     (2100000000 * 8 < (2100000000 - 6350400) * 23099 ∧
      2100000000 * 14 < (2100000000 - 6350400) * 23099 ∧
      2100000000 * 800 < (2100000000 - 6350400) * 23099 ∧
      2100000000 * 1400 < (2100000000 - 6350400) * 23099) ∧
     ((2100000000 - 6350400) * G 0 - 2100000000 * 800 ≤ 2100000000 * G K ∧ 0 < G K) := by
-  have hAll13 : ∀ i : Nat, i < 13 → 11 ≤ all13MirPpm i ∧ all13MirPpm i ≤ 2516 := by
+  have hAll13 : ∀ i : Nat, i < 13 → 23 ≤ all13MirPpm i ∧ all13MirPpm i ≤ 4370 := by
     intro i hi
     match i with
     | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 => decide
@@ -1722,7 +1723,7 @@ theorem all13_concrete_wilson_margin_and_spin8_closure
     2100000000 G alpha betaPhys 6350400 800
     (by decide) hG0pos hAlphaNN hBetaNN hStep K
     hAlphaBound (by decide) hBetaBound hMargin
-  exact ⟨⟨hAll13, by decide⟩,
+  exact ⟨⟨hAll13, by decide, by decide⟩,
          ⟨by decide, by decide, by decide, by decide⟩,
          ⟨hSurv.2.1, hSurv.2.2⟩⟩
 

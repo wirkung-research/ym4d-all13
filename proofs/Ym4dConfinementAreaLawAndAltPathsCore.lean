@@ -497,7 +497,7 @@ theorem alt_path_w1_pvm_p35_shifted_hankel_zero_e172
 
 /-- ALTERNATIVE PATH W2 (ZERO E172 DEPENDENCY):
     Composes (i) O'Neill `GeoFull` curvature ray `c_AT ≥ (V-1)/(4V) ≥ 20/81` (`V ≥ 81`),
-    (ii) Defective Bakry-Émery threshold `β* = 98/100` beating 4-color IR `534/1000` by `+83.5%`,
+    (ii) Defective Bakry-Émery threshold `β* = 98/100` beating 4-color IR `526/1000` by `+86.3%`,
     and (iii) Cheeger-PS lifted spectral gap amplification (`γ_lift ≥ γ_rev > 0`). -/
 theorem alt_path_w2_oneill_defective_be_cheeger_lift
     (V gamRev gamLift gamDen : Int)
@@ -505,8 +505,8 @@ theorem alt_path_w2_oneill_defective_be_cheeger_lift
     (hRevPos : 0 < gamRev) (hLiftGe : gamRev ≤ gamLift) :
     -- (1) O'Neill GeoFull β*_Wilson ≥ (3V - 1)/(12V) > 1/6 uniformly ∀ L ≥ 3:
     (1 * (12 * V) < (3 * V - 1) * 6 ∧ 20 * (4 * V) ≤ (V - 1) * 81) ∧
-    -- (2) Defective BE β* = 98/100 clears 4-color IR 534/1000 by > +83%:
-    (534 * 183 < 980 * 100) ∧
+    -- (2) Defective BE β* = 98/100 clears 4-color IR 526/1000 by > +86%:
+    (526 * 186 < 980 * 100) ∧
     -- (3) Cheeger-PS lifted positive spectral gap preserved:
     (0 < gamLift ∧ 0 < gamLift * gamDen) := by
   exact ⟨⟨by omega, by omega⟩, by decide, ⟨by omega, Int.mul_pos (by omega) hGamDen⟩⟩
