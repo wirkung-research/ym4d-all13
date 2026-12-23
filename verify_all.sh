@@ -81,7 +81,7 @@ echo "SMT2_ALL${smt_files}_UNSAT_PASS | z3_unsat=$z3_total | bitwuzla_unsat=$bwz
 
 echo "=== [3/4] Automated SMT-LIB2 Non-Vacuity SAT Audit (Premises Satisfiable) ==="
 nv_total=0
-for base in theorem_ym4d_confinement_and_altpaths_z3.smt2 theorem_ym4d_center_bitmask_and_4k_bwz.smt2; do
+for base in theorem_ym4d_confinement_and_altpaths_z3.smt2 theorem_ym4d_center_bitmask_and_4k_bwz.smt2 theorem_ym4d_transfer_operator_relay_z3.smt2 theorem_ym4d_transfer_operator_relay_bwz.smt2; do
   src="$ROOT/smt2/$base"
   [[ -f "$src" ]] || continue
   dst="$BUILD_DIR/smt2_nonvac/$base"
