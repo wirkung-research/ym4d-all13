@@ -82,7 +82,7 @@ def build_catalog() -> dict:
         })
     return {
         "repository": "wirkung-research/ym4d-all13",
-        "version": "2.2.0",
+        "version": "2.2.1",
         "license": "PolyForm-Noncommercial-1.0.0",
         "file_count": len(entries),
         "merkle_root": compute_merkle(entries),

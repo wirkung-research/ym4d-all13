@@ -243,3 +243,36 @@
 ))
 (check-sat)
 (pop 1)
+
+; 17. Concrete Hodge Intra-Block Gap Delta_min = 3/4 (sqrt(2) > 14142/10000, e^(14/5) > 209096/15000 > 8, lam_0 > 7/8)
+(push 1)
+(declare-const mIR Int)
+(assert (>= mIR 11)) (assert (<= mIR 2516))
+(assert (or
+  (>= (* 14142 14142) (* 2 10000 10000))
+  (>= (* 14 10000) (* 2 14142 5))
+  (<= 209096 (* 13 15000))
+  (<= (* 8 (- 1000000 mIR)) (* 7 1000000))
+))
+(check-sat)
+(pop 1)
+
+; 18. Concrete All-13 & Spin(8) Margin Closure: (1 - A_tot)*G_0 - B_tot > 0 for C = 1/20000 AND C_cons = 1/2000
+(push 1)
+(declare-const G0 Int) (declare-const GK Int)
+(define-fun D () Int 2100000000)
+(define-fun Atot () Int 6350400) ; 3024 / 10^9 = 54 * 56 / 10^9
+(define-fun Bcanon4 () Int 8)    ; (8/7) * (1/20000)^2 / (3/4) = 8 / (21*10^8)
+(define-fun Bcons4 () Int 800)   ; (8/7) * (1/2000)^2 / (3/4)  = 800 / (21*10^8)
+(define-fun Bcons2 () Int 1400)  ; 2 * (1/2000)^2 / (3/4)      = 1400 / (21*10^8)
+(assert (>= G0 23099))           ; 23099/(21*10^8) < 11/1000011 <= G_0(Spin(8))
+(assert (<= (- (* (- D Atot) G0) (* D Bcons2)) (* D GK)))
+(assert (or
+  (>= (* 23099 1000011) (* 11 D))
+  (>= (* D Bcanon4) (* (- D Atot) G0))
+  (>= (* D Bcons4) (* (- D Atot) G0))
+  (>= (* D Bcons2) (* (- D Atot) G0))
+  (<= GK 0)
+))
+(check-sat)
+(pop 1)

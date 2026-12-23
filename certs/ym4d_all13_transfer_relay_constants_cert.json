@@ -1,0 +1,577 @@
+{
+  "schema": "ym4d_all13_transfer_relay_constants_cert_v1",
+  "author": "David Tom Foss (Wirkung Inc.)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "version": "2.2.1",
+  "zero_float_exact_rational": true,
+  "derivation_summary": {
+    "intra_block_hodge_gap_mH": 2,
+    "sqrt2_lb": {
+      "num": 14142,
+      "den": 10000
+    },
+    "two_sqrt_mH_lb": {
+      "num": 14,
+      "den": 5
+    },
+    "exp_14_5_taylor4_lb": {
+      "num": 209096,
+      "den": 15000
+    },
+    "mu2_intra_block_ub": {
+      "num": 1,
+      "den": 8
+    },
+    "lambda_tilde_lb_all13": {
+      "num": 7,
+      "den": 8
+    },
+    "delta_min": {
+      "num": 3,
+      "den": 4
+    },
+    "bkar_coordination_const": {
+      "num": 27,
+      "den": 4
+    },
+    "action_to_measure_ratio_prefactor_c_alpha": 54,
+    "conservative_uv_3series_raw_ub": {
+      "num": 7,
+      "den": 125000000
+    },
+    "A_tot_ub": {
+      "num": 189,
+      "den": 62500000
+    },
+    "C_schur_canonical": {
+      "num": 1,
+      "den": 20000
+    },
+    "C_schur_conservative_10x": {
+      "num": 1,
+      "den": 2000
+    },
+    "C2_over_delta_min_canonical": {
+      "num": 1,
+      "den": 300000000
+    },
+    "B_tot_4k_canonical": {
+      "num": 1,
+      "den": 262500000
+    },
+    "B_tot_2k_canonical": {
+      "num": 1,
+      "den": 150000000
+    },
+    "C2_over_delta_min_conservative_10x": {
+      "num": 1,
+      "den": 3000000
+    },
+    "B_tot_4k_conservative_10x": {
+      "num": 1,
+      "den": 2625000
+    },
+    "B_tot_2k_conservative_10x": {
+      "num": 1,
+      "den": 1500000
+    }
+  },
+  "tightest_group": "Spin(8)",
+  "all13_groups_certified": 13,
+  "groups": [
+    {
+      "group": "SU(2)",
+      "h_dual": 2,
+      "dim_g": 3,
+      "beta_ir": {
+        "num": 534,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 629,
+        "den": 250000
+      },
+      "g0_lb": {
+        "num": 629,
+        "den": 250629
+      },
+      "lam0_lb": {
+        "num": 249371,
+        "den": 250000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 137593125059,
+        "den": 54825093750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 157249106761,
+        "den": 62657250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 275144896333,
+        "den": 109650187500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 9825484561,
+        "den": 3916078125000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "Sp(2)",
+      "h_dual": 3,
+      "dim_g": 10,
+      "beta_ir": {
+        "num": 1153,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 307,
+        "den": 500000
+      },
+      "g0_lb": {
+        "num": 307,
+        "den": 500307
+      },
+      "lam0_lb": {
+        "num": 499693,
+        "den": 500000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 22385209999,
+        "den": 36480718750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 25582978021,
+        "den": 41692250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 44742903113,
+        "den": 72961437500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 1597216321,
+        "den": 2605765625000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "SU(3)",
+      "h_dual": 3,
+      "dim_g": 8,
+      "beta_ir": {
+        "num": 1219,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 31,
+        "den": 125000
+      },
+      "g0_lb": {
+        "num": 31,
+        "den": 125031
+      },
+      "lam0_lb": {
+        "num": 124969,
+        "den": 125000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 6781125301,
+        "den": 27350531250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 7749768179,
+        "den": 31257750000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 13541620487,
+        "den": 54701062500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 483071129,
+        "den": 1953609375000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "Sp(3)",
+      "h_dual": 4,
+      "dim_g": 21,
+      "beta_ir": {
+        "num": 2022,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 1469,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 1469,
+        "den": 1001469
+      },
+      "lam0_lb": {
+        "num": 998531,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 2185999617,
+        "den": 1490281250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 122415740107,
+        "den": 83455750000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 30596125953,
+        "den": 20863937500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 7647541207,
+        "den": 5215984375000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "SU(4)",
+      "h_dual": 4,
+      "dim_g": 15,
+      "beta_ir": {
+        "num": 2146,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 139,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 139,
+        "den": 1000139
+      },
+      "lam0_lb": {
+        "num": 999861,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 13030853401,
+        "den": 93763031250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 104244684053,
+        "den": 750104250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 25990982687,
+        "den": 187526062500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 6484350953,
+        "den": 46881515625000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "G_2",
+      "h_dual": 4,
+      "dim_g": 14,
+      "beta_ir": {
+        "num": 2224,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 7,
+        "den": 10000
+      },
+      "g0_lb": {
+        "num": 7,
+        "den": 10007
+      },
+      "lam0_lb": {
+        "num": 9993,
+        "den": 10000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 4593711091,
+        "den": 6567093750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 5249934089,
+        "den": 7505250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 9182468717,
+        "den": 13134187500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 327811289,
+        "den": 469078125000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "SU(5)",
+      "h_dual": 5,
+      "dim_g": 24,
+      "beta_ir": {
+        "num": 3364,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 59,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 59,
+        "den": 1000059
+      },
+      "lam0_lb": {
+        "num": 999941,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 12905377589,
+        "den": 218762906250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 14748288631,
+        "den": 250014750000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 25645745443,
+        "den": 437525812500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 911454931,
+        "den": 15625921875000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "Spin(7)",
+      "h_dual": 5,
+      "dim_g": 21,
+      "beta_ir": {
+        "num": 3479,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 107,
+        "den": 500000
+      },
+      "g0_lb": {
+        "num": 107,
+        "den": 500107
+      },
+      "lam0_lb": {
+        "num": 499893,
+        "den": 500000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 70217287391,
+        "den": 328195218750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 80247256789,
+        "den": 375080250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 140187021817,
+        "den": 656390437500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 4999981489,
+        "den": 23442515625000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "Spin(8)",
+      "h_dual": 6,
+      "dim_g": 28,
+      "beta_ir": {
+        "num": 5255,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 11,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 11,
+        "den": 1000011
+      },
+      "lam0_lb": {
+        "num": 999989,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 801803127,
+        "den": 72917468750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 916108333,
+        "den": 83334250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 1548605649,
+        "den": 145834937500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 53819233,
+        "den": 5208390625000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "F_4",
+      "h_dual": 9,
+      "dim_g": 52,
+      "beta_ir": {
+        "num": 12431,
+        "den": 1000
+      },
+      "m_ir_lb": {
+        "num": 109,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 109,
+        "den": 1000109
+      },
+      "lam0_lb": {
+        "num": 999891,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 97053641,
+        "den": 890531250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 110915539,
+        "den": 1017750000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 193435567,
+        "den": 1781062500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 6890239,
+        "den": 63609375000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "E_6",
+      "h_dual": 12,
+      "dim_g": 78,
+      "beta_ir": {
+        "num": 2275,
+        "den": 100
+      },
+      "m_ir_lb": {
+        "num": 567,
+        "den": 250000
+      },
+      "g0_lb": {
+        "num": 567,
+        "den": 250567
+      },
+      "lam0_lb": {
+        "num": 249433,
+        "den": 250000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 372091998371,
+        "den": 164434593750000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 425247461209,
+        "den": 187925250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 744059966077,
+        "den": 328869187500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 26570214409,
+        "den": 11745328125000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "E_7",
+      "h_dual": 18,
+      "dim_g": 133,
+      "beta_ir": {
+        "num": 5284,
+        "den": 100
+      },
+      "m_ir_lb": {
+        "num": 629,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 629,
+        "den": 1000629
+      },
+      "lam0_lb": {
+        "num": 999371,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 19656071437,
+        "den": 31269656250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 157247856761,
+        "den": 250157250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 39288556619,
+        "den": 62539312500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 9817672061,
+        "den": 15634828125000
+      },
+      "all_four_margins_strictly_positive": true
+    },
+    {
+      "group": "E_8",
+      "h_dual": 30,
+      "dim_g": 248,
+      "beta_ir": {
+        "num": 15903,
+        "den": 100
+      },
+      "m_ir_lb": {
+        "num": 223,
+        "den": 1000000
+      },
+      "g0_lb": {
+        "num": 223,
+        "den": 1000223
+      },
+      "lam0_lb": {
+        "num": 999777,
+        "den": 1000000
+      },
+      "surviving_gap_lb_canon_4k": {
+        "num": 20905829557,
+        "den": 93770906250000
+      },
+      "surviving_gap_lb_canon_2k": {
+        "num": 167244493121,
+        "den": 750167250000000
+      },
+      "surviving_gap_lb_cons10x_4k": {
+        "num": 41740929059,
+        "den": 187541812500000
+      },
+      "surviving_gap_lb_cons10x_2k": {
+        "num": 10421836421,
+        "den": 46885453125000
+      },
+      "all_four_margins_strictly_positive": true
+    }
+  ]
+}
