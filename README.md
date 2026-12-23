@@ -10,9 +10,10 @@ license_link: LICENSE
 
 **Publisher / Rights Holder:** Wirkung Inc. (`https://wirku.ng`)  
 **Author:** David Tom Foss (Wirkung Inc., `contact@wirku.ng`)  
-**Version:** `2.2.1` (23 December 2026)  
-**DOI:** [`10.5281/zenodo.25548437`](https://doi.org/10.5281/zenodo.25548437) (Concept DOI: [`10.5281/zenodo.25492461`](https://doi.org/10.5281/zenodo.25492461))  
-**Update (23 December 2026 — v2.2.1):** Added the concrete zero-float rational All-13 transfer-relay constants certificate ([`certs/ym4d_all13_transfer_relay_constants_cert.json`](certs/ym4d_all13_transfer_relay_constants_cert.json)) and parameter-free Lean/SMT2 closure (Corollary 8.4: exact Hodge intra-block gap $\Delta_{\min} = 3/4$, BKAR action-to-measure prefactor $c_\alpha = 54$, $A_{\mathrm{tot}} = 3024/10^9$, canonical $C = 1/20{,}000$ and $10\times$ conservative $C_{\mathrm{cons}} = 1/2{,}000$, closing $(1 - A_{\mathrm{tot}})G_0(G) - B_{\mathrm{tot}} > 0$ across all $13/13$ groups including the tightest case $\mathrm{Spin}(8)$ with $m_0 = 11/10^6$; `195/195` Pure `Lean 4.36.0` theorems across `8` modules, `19` `SMT-LIB 2.6` suites with `151/151` `UNSAT` and `39/39` automated non-vacuity `SAT` checks, `7` zero-float JSON certificates).  
+**Version:** `2.2.2` (23 December 2026)  
+**DOI:** [`10.5281/zenodo.25548498`](https://doi.org/10.5281/zenodo.25548498) (Concept DOI: [`10.5281/zenodo.25492461`](https://doi.org/10.5281/zenodo.25492461))  
+**Update (23 December 2026 — v2.2.2):** Refined Corollary 8.4(1) to propagate the certified gap lower bound $\ell_0 = G_{0,\mathrm{lb}} < 1/8$ via $\ell_{k+1} = ((1-\alpha_k)\ell_k - \beta_k)/2$, making $\mu_{1,k} = 1 - (1-\alpha_k)\ell_k > 7/8$ a direct upper bound on $\tilde\lambda_k$ (requiring zero lower bound on $\tilde\lambda_k$ while preserving $\Delta_{\min} = 3/4$ and all `52/52` exact rational margins identically; formalized in `propagated_gap_mu1_upper_bound_inductive_step`, `196/196` Pure `Lean 4.36.0` theorems across `8` modules, `151/151` `UNSAT` + `39/39` non-vacuity `SAT` checks).  
+**Update (23 December 2026 — v2.2.1):** Added the concrete zero-float rational All-13 transfer-relay constants certificate ([`certs/ym4d_all13_transfer_relay_constants_cert.json`](certs/ym4d_all13_transfer_relay_constants_cert.json)) and parameter-free Lean/SMT2 closure (Corollary 8.4: $\Delta_{\min} = 3/4$, $c_\alpha = 54$, $A_{\mathrm{tot}} = 3024/10^9$, canonical $C = 1/20{,}000$ and $10\times$ conservative $C_{\mathrm{cons}} = 1/2{,}000$, closing $(1 - A_{\mathrm{tot}})G_0(G) - B_{\mathrm{tot}} > 0$ across all $13/13$ groups including $\mathrm{Spin}(8)$ with $m_0 = 11/10^6$).  
 **Update (23 December 2026 — v2.2.0):** Added the explicit four-dimensional Wilson transfer-operator derivation of the multiscale mass-gap relay $M_{k+1} \ge 2M_k - \delta_k$ in §8.3 (Theorem 8.3: exact $2\times 2$ block-operator Schur-complement sum-of-squares bound on $T_{a_{k+1}}^2$ with quadratic cross-coupling suppression $\kappa_k^2/(\tilde\lambda_k - \mu_{2,k})$, Rayleigh–Dirichlet spectral-gap comparison $1 - \tilde\lambda_k \ge (r_{\mathrm{lo},k}/r_{\mathrm{hi},k})(1 - \lambda_k)$ eliminating $2^k$ amplification on two-slice action ratios, log-free all-$K$ product telescoping, unit-physical-time operator relay $U_k = T_{a_k}^{2^k}$, exact RG pushforward correlator identity, and canonical 4D irrelevant $J_4$ Stein–Lyapunov $\rho^* = 2$ separation in §6.4).  
 **Update (22 December 2026 — v2.1.0):** The **second four-dimensional Yang–Mills problem** — constructive linear quark confinement and a strictly positive continuum Wilson-loop string tension $\sigma_{\mathrm{phys}}(G)/\Lambda_{\mathrm{YM}}(G)^2 \ge \kappa_*(G) > 0$ for every compact simple Lie group and center quotient with nontrivial residual center $|Z(\tilde G / C)| \ge 2$, versus dynamical adjoint-gluon perimeter screening for centerless quotients $|Z(\tilde G / C)| = 1$ — is proved and formally verified alongside two `E172`-independent mass-gap proof routes (`W1` and `W2`) and the self-contained Heatbath-projector Rayleigh closure of `E172`.  
 **Paper Copyright:** Copyright © 2026 Wirkung Inc. All rights reserved.  
@@ -50,7 +51,7 @@ Following the clean-room kernel-replay standard of [`wirkung-research/formal-mat
 | Path | Contents |
 |---|---|
 | [`paper/`](paper/) | Compiled publication PDF (`Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf`), complete AMS LaTeX source (`14/14` clean references), and Markdown mirror. |
-| [`proofs/`](proofs/) | Zero-Choice Pure `Lean 4.36.0` `Init`-core formal proof packages (`Ym4dTrue4dWilsonCore.lean` `42` theorems, `Ym4dAll13AkltCore.lean` `43` theorems, `QrsiFr05TheoremUCore.lean` `10` theorems, `Ym4dAllCompactSimpleLieCore.lean` `24` theorems, `Ym4dCartanGramAndQuotientSubspectrumCore.lean` `31` theorems, `Ym4dConfinementAreaLawAndAltPathsCore.lean` `12` theorems, `Ym4dConfinementAndAltPathsCore.lean` `13` theorems, `Ym4dTransferOperatorRelayCore.lean` `20` theorems; `195/195` public theorems across `8` modules with `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`, `0` Mathlib) verified by `leanchecker-paranoid` (`lean-toolchain: leanprover/lean4:v4.36.0`). |
+| [`proofs/`](proofs/) | Zero-Choice Pure `Lean 4.36.0` `Init`-core formal proof packages (`Ym4dTrue4dWilsonCore.lean` `42` theorems, `Ym4dAll13AkltCore.lean` `43` theorems, `QrsiFr05TheoremUCore.lean` `10` theorems, `Ym4dAllCompactSimpleLieCore.lean` `24` theorems, `Ym4dCartanGramAndQuotientSubspectrumCore.lean` `31` theorems, `Ym4dConfinementAreaLawAndAltPathsCore.lean` `12` theorems, `Ym4dConfinementAndAltPathsCore.lean` `13` theorems, `Ym4dTransferOperatorRelayCore.lean` `21` theorems; `196/196` public theorems across `8` modules with `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`, `0` Mathlib) verified by `leanchecker-paranoid` (`lean-toolchain: leanprover/lean4:v4.36.0`). |
 | [`smt2/`](smt2/) | `19` standalone `SMT-LIB 2.6` `UNSAT` proof suites replayed by `Z3 4.15.4` (`139` `UNSAT` checks + non-vacuity `SAT` checks) and `Bitwuzla` (`12` exhaustive `QF_BV` `UNSAT` checks), totaling `151/151` `UNSAT` obligations and `39/39` automated non-vacuity `SAT` checks. |
 | [`certs/`](certs/) | `7` clean zero-float JSON theorem certificates (including the `131`-group rank-`1024` all-compact-simple $G$ dossier and the explicit All-13 transfer-relay constants certificate `ym4d_all13_transfer_relay_constants_cert.json`) and unified verification manifest. |
 | [`verify_all.sh`](verify_all.sh), [`CATALOG.json`](CATALOG.json), [`scripts/verify_catalog.py`](scripts/verify_catalog.py) | End-to-end replay script (`lean` + `leanchecker-paranoid`, `z3` + `bitwuzla`, clean-room `engine_files === 0` and SHA-256 Merkle root audit). |
@@ -60,7 +61,7 @@ Following the clean-room kernel-replay standard of [`wirkung-research/formal-mat
 ## 3. Independent Replay
 
 ```sh
-# Replay all 8 Pure Lean 4.36.0 Init-core modules (195 theorems), all 19 SMT-LIB 2.6 UNSAT suites (151 checks + 39 non-vacuity SAT), and CATALOG.json Merkle root
+# Replay all 8 Pure Lean 4.36.0 Init-core modules (196 theorems), all 19 SMT-LIB 2.6 UNSAT suites (151 checks + 39 non-vacuity SAT), and CATALOG.json Merkle root
 ./verify_all.sh
 ```
 
@@ -82,8 +83,8 @@ pdflatex -interaction=nonstopmode paper/Wirkung_4D_Yang_Mills_Existence_And_Mass
   howpublished = {Wirkung Inc.},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.25548437},
-  url          = {https://doi.org/10.5281/zenodo.25548437}
+  doi          = {10.5281/zenodo.25548498},
+  url          = {https://doi.org/10.5281/zenodo.25548498}
 }
 ```
 

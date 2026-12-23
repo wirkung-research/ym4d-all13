@@ -1,9 +1,9 @@
 {
   "repository": "wirkung-research/ym4d-all13",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "license": "PolyForm-Noncommercial-1.0.0",
   "file_count": 45,
-  "merkle_root": "494a7ad1fd0f24eb77205e8add213093e3a28f46b7c439cece8b8bae112d34a6",
+  "merkle_root": "dd1fdcd39193e33568d1ffb644c6b1b3b6052e474ef63238844ba5a87b4b9838",
   "files": [
     {
       "path": ".gitignore",
@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2445,
-      "sha256": "51ce46befbfa5c7c06f0532365863a08694380c0b6bc5d4162ac37285dca83f2"
+      "bytes": 2477,
+      "sha256": "b889d743e4771cd5d822570e8e3d775d72573bb32bed6fd6c2de74041cd1d84d"
     },
     {
       "path": "CITATION.cff",
       "bytes": 933,
-      "sha256": "2933dc69d3536a0f6974915b3373a38d27a44e5e953540316f3f75dd276d5dcb"
+      "sha256": "50c6c2896816f8a9dce3e6aecd15b9e62decd7a1b6216fe46dda227329725e5e"
     },
     {
       "path": "LICENSE",
@@ -27,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10555,
-      "sha256": "78f65b9f8e3e26db8e5b25855043f12f3928c54d5fe07abffd135229447d6546"
+      "bytes": 10895,
+      "sha256": "fa344c123771178aac6688894d6e529a76391521cf5efb56e1d02f21b71b4cb5"
     },
     {
       "path": "certs/theorem_4color_2core_surface_all13_dossier.json",
@@ -62,23 +62,23 @@
     },
     {
       "path": "certs/ym4d_all13_transfer_relay_constants_cert.json",
-      "bytes": 12337,
-      "sha256": "aafe3758de801ac01c06e8f033c7a5d709954f02c733fefb2d80734a8d6fb718"
+      "bytes": 12447,
+      "sha256": "abef0e8de8f044485a436f310d670b65dd84bbc44c31c3c26cfc90f5ffa031a4"
     },
     {
       "path": "paper/WIRKUNG_4D_YANG_MILLS_EXISTENCE_AND_MASS_GAP_ALL13_2026.md",
-      "bytes": 241186,
-      "sha256": "53729c5f24386c3a7bf38453e0074bc556985c18f396a5854e2af2b3ddce94bd"
+      "bytes": 241936,
+      "sha256": "772ee285b75f172ba283d8aec58333d96503c1a1c61f94a2b467cbf05652d5da"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.pdf",
-      "bytes": 1271347,
-      "sha256": "14be1c6f600bdbeb40291b8ac7ca15c71a2d7edab6ec8bfe4c25dfb50cce18f0"
+      "bytes": 1271614,
+      "sha256": "9411eaf9be39e3af63842b866d012214d679704441312aaeb4963ec224777ea1"
     },
     {
       "path": "paper/Wirkung_4D_Yang_Mills_Existence_And_Mass_Gap_All13_2026.tex",
-      "bytes": 255102,
-      "sha256": "e5d32e4b44a945139459f682549294405a434ad5e18fc075957919c7ac010b52"
+      "bytes": 255867,
+      "sha256": "8c169f0d67273f180bdb569b485d7d90aa383395ec8d1490fdf5300d8e290512"
     },
     {
       "path": "proofs/QrsiFr05TheoremUCore.lean",
@@ -112,8 +112,8 @@
     },
     {
       "path": "proofs/Ym4dTransferOperatorRelayCore.lean",
-      "bytes": 89647,
-      "sha256": "9eb4fe173c3e8dd242d555384616940defb05530557c8f6de963d9fc8442e1b1"
+      "bytes": 93214,
+      "sha256": "4f343f180fcd0b6dfd82992969c14559ba720afbf8122783b750957b2d2ab728"
     },
     {
       "path": "proofs/Ym4dTrue4dWilsonCore.lean",
@@ -128,7 +128,7 @@
     {
       "path": "scripts/verify_catalog.py",
       "bytes": 3461,
-      "sha256": "177949962c8afe41edd61a6b898cd082c23e0744495693c725ded723a0c1a366"
+      "sha256": "e8db2728250d5927a2d323ab57239a4f97cbee8a68fff13a1919af714412a456"
     },
     {
       "path": "smt2/causal_v5_allk_semigroup_inductive.smt2",
@@ -207,8 +207,8 @@
     },
     {
       "path": "smt2/theorem_ym4d_transfer_operator_relay_z3.smt2",
-      "bytes": 9243,
-      "sha256": "e576c4ada40e6568e04f263d3c7d03cc9103ccb8b5b575c6aee75265932a7abe"
+      "bytes": 9691,
+      "sha256": "43e47cf23195032dd31b4b3ffdc2c8430e01aaacf635501ef92483f75f326ae3"
     },
     {
       "path": "smt2/ym24_theorems.smt2",

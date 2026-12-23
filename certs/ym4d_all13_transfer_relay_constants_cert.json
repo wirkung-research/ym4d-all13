@@ -2,7 +2,7 @@
   "schema": "ym4d_all13_transfer_relay_constants_cert_v1",
   "author": "David Tom Foss (Wirkung Inc.)",
   "license": "PolyForm-Noncommercial-1.0.0",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "zero_float_exact_rational": true,
   "derivation_summary": {
     "intra_block_hodge_gap_mH": 2,
@@ -22,9 +22,13 @@
       "num": 1,
       "den": 8
     },
-    "lambda_tilde_lb_all13": {
+    "mu1_propagated_upper_bound_min_all13": {
       "num": 7,
       "den": 8
+    },
+    "initial_gap_lb_max_all13_lt_one_eighth": {
+      "num": 2516,
+      "den": 1002516
     },
     "delta_min": {
       "num": 3,
